@@ -26,6 +26,7 @@ jobs:
       - name: Fetch IOCs
         env:
           ABUSEIPDB_API_KEY: ${{ secrets.ABUSEIPDB_API_KEY }}
+          OTX_API_KEY: ${{ secrets.OTX_API_KEY }}
         run: python scripts/fetch_iocs.py
 
       - name: Cross-reference

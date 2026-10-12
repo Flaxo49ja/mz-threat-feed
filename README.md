@@ -23,7 +23,9 @@ to threat intel instead of header scanning.
    per-country tagging.
 2. `scripts/fetch_iocs.py` — pulls recent malicious IOCs from
    [URLhaus](https://urlhaus.abuse.ch) (no key) and optionally
-   [AbuseIPDB](https://www.abuseipdb.com) (free tier, needs API key).
+   [AbuseIPDB](https://www.abuseipdb.com) (free tier, needs API key) and
+   [AlienVault OTX](https://otx.alienvault.com) (free account, needs API key,
+   recently-active indicators via the subscription export).
 3. `scripts/cross_reference.py` — resolves each IOC to an IP and checks
    whether it falls inside a tracked SADC prefix, tagging each match with
    its country.
@@ -51,6 +53,7 @@ to threat intel instead of header scanning.
 pip install -r requirements.txt   # stdlib only for now, kept for future deps
 python scripts/fetch_prefixes.py
 export ABUSEIPDB_API_KEY=your_key_here   # optional
+export OTX_API_KEY=your_otx_key_here    # optional
 python scripts/fetch_iocs.py
 python scripts/cross_reference.py
 python scripts/generate_dashboard.py
@@ -66,7 +69,9 @@ open docs/index.html docs/digest.html   # or: python -m http.server -d docs
 2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 3. (Optional) Settings → Secrets and variables → Actions → add
    `ABUSEIPDB_API_KEY` if you want AbuseIPDB coverage
-   ([free signup](https://www.abuseipdb.com/register)).
+   ([free signup](https://www.abuseipdb.com/register)), and/or
+   `OTX_API_KEY` for AlienVault OTX coverage
+   ([free account](https://otx.alienvault.com) → API key in user settings).
 4. Run the workflow once manually (Actions tab → Update Mozambique Threat
    Feed → Run workflow) or wait for the daily cron.
 
@@ -77,8 +82,9 @@ open docs/index.html docs/digest.html   # or: python -m http.server -d docs
   but confirm the holder before committing). Remaining SADC states
   (Lesotho, Eswatini, Madagascar, Mauritius, Seychelles, Comoros, DR Congo)
   are candidates for future runs.
-- Add AlienVault OTX as a third IOC source (needs free API key + pulse
-  subscription) — same shape as `fetch_abuseipdb()` in `scripts/fetch_iocs.py`.
+- ~~Add AlienVault OTX as a third IOC source~~ → **done 2026-10-12:**
+  `fetch_otx()` in `scripts/fetch_iocs.py`, same skip-without-key shape as
+  AbuseIPDB; needs the `OTX_API_KEY` Actions secret.
 - News digest: for LLM-quality triage, add `DIGEST_LLM_API_KEY` (Actions
   secret) and optionally `DIGEST_LLM_BASE_URL` / `DIGEST_LLM_MODEL`
   (Actions variables) pointing at any OpenAI-compatible endpoint.

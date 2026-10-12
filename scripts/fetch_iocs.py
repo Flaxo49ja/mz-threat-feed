@@ -2,12 +2,15 @@
 """Pull malicious IP/domain IOCs from free threat-intel feeds.
 - URLhaus: no API key needed, pulls recent malicious URLs -> extracts host/IP.
 - AbuseIPDB: needs ABUSEIPDB_API_KEY env var (free tier: 1000 checks/day, blacklist endpoint).
+- AlienVault OTX: needs OTX_API_KEY env var (free account); pulls recently
+  active indicators via the pulses-subscription export endpoint.
 Output: data/iocs.json -> [{ioc, type, source, first_seen, tags}]
 """
 import csv
 import io
 import json
 import os
+import time
 import urllib.request
 from pathlib import Path
 
@@ -16,6 +19,7 @@ OUT = ROOT / "data" / "iocs.json"
 
 URLHAUS_CSV = "https://urlhaus.abuse.ch/downloads/csv_recent/"
 ABUSEIPDB_BLACKLIST = "https://api.abuseipdb.com/api/v2/blacklist"
+OTX_EXPORT = "https://otx.alienvault.com/api/v1/indicators/export"
 
 
 def _parse_urlhaus(raw: str) -> list[dict]:
@@ -94,6 +98,65 @@ def fetch_abuseipdb() -> list[dict]:
     return iocs
 
 
+def _otx_stream_indicators(key: str, itype: str, limit: int = 500) -> list[dict]:
+    """Stream the OTX subscription export for one indicator type.
+    The export endpoint returns newline-delimited JSON objects with fields
+    including indicator + modified; limit lines read to keep cron runtime
+    bounded (the export is long, we only want recently-active ones)."""
+    req = urllib.request.Request(
+        f"{OTX_EXPORT}?type={itype}",
+        headers={"X-OTX-API-KEY": key, "Accept": "application/x-ndjson"},
+    )
+    out = []
+    deadline = time.time() + 45  # hard cap so the daily job can't hang
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        for line in resp:
+            if len(out) >= limit or time.time() > deadline:
+                break
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            indicator = rec.get("indicator")
+            if not indicator:
+                continue
+            out.append({
+                "ioc": indicator,
+                "type": "ip" if itype == "IPv4" else "domain_or_ip",
+                "source": "otx",
+                "first_seen": rec.get("modified"),
+                "tags": "otx_pulse_export",
+            })
+    return out
+
+
+def fetch_otx() -> list[dict]:
+    key = os.environ.get("OTX_API_KEY")
+    if not key:
+        print("OTX_API_KEY not set, skipping AlienVault OTX")
+        return []
+    iocs: list[dict] = []
+    for itype in ("IPv4", "domain"):
+        try:
+            got = _otx_stream_indicators(key, itype)
+            iocs.extend(got)
+            print(f"OTX {itype}: {len(got)} indicators")
+        except Exception as e:
+            print(f"OTX {itype} export failed: {e}")
+    # OTX exports can repeat an indicator across types; dedupe here so the
+    # caller's global (ioc, source) dedupe stays fair to other sources.
+    seen = set()
+    deduped = []
+    for ioc in iocs:
+        if ioc["ioc"] not in seen:
+            seen.add(ioc["ioc"])
+            deduped.append(ioc)
+    return deduped
+
+
 def main():
     all_iocs = []
     try:
@@ -109,6 +172,13 @@ def main():
         all_iocs.extend(abuse_iocs)
     except Exception as e:
         print(f"AbuseIPDB fetch failed: {e}")
+
+    try:
+        otx_iocs = fetch_otx()
+        print(f"OTX: {len(otx_iocs)} IOCs")
+        all_iocs.extend(otx_iocs)
+    except Exception as e:
+        print(f"OTX fetch failed: {e}")
 
     # Dedupe on (ioc, source): the same host appears in many URLs/entries,
     # and duplicates would inflate counts and DNS work downstream.
