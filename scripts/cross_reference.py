@@ -19,10 +19,13 @@ DNS_TIMEOUT = 3.0   # seconds per resolution
 MAX_WORKERS = 20
 
 
-def load_networks():
+def load_networks(prefix_file=None):
     """Load (network, asn, org, country_code) tuples from the multi-country
     prefix file, with a legacy fallback to the MZ-only file."""
-    path = PREFIXES if PREFIXES.exists() else LEGACY_PREFIXES
+    if prefix_file is not None:
+        path = Path(prefix_file)
+    else:
+        path = PREFIXES if PREFIXES.exists() else LEGACY_PREFIXES
     entries = json.loads(path.read_text())
     networks = []
     for e in entries:
@@ -47,19 +50,9 @@ def resolve_to_ip(ioc: str) -> str | None:
         return None
 
 
-def main():
-    networks = load_networks()
-    iocs = json.loads(IOCS.read_text())
-    countries = sorted({c for *_, c in networks})
-    print(f"Checking {len(iocs)} IOCs against {len(networks)} prefixes in {len(countries)} countries ({', '.join(countries)})...")
-
-    # gethostbyname is a blocking libc call with no timeout parameter, so run
-    # resolutions in a bounded pool: 20 workers x 3s socket timeout keeps a
-    # dead resolver from stalling the daily cron.
-    socket.setdefaulttimeout(DNS_TIMEOUT)
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        resolved = list(pool.map(resolve_to_ip, (e["ioc"] for e in iocs)))
-
+def find_matches(iocs, resolved, networks):
+    """Pair each IOC with the first tracked prefix containing its IP.
+    `resolved` is the parallel list of IP strings (None when DNS failed)."""
     matches = []
     for ioc_entry, ip_str in zip(iocs, resolved):
         if not ip_str:
@@ -73,6 +66,23 @@ def main():
                 matches.append({**ioc_entry, "resolved_ip": ip_str, "matched_asn": asn,
                                 "matched_org": name, "matched_country": code})
                 break
+    return matches
+
+
+def main():
+    networks = load_networks()
+    iocs = json.loads(IOCS.read_text())
+    countries = sorted({c for *_, c in networks})
+    print(f"Checking {len(iocs)} IOCs against {len(networks)} prefixes in {len(countries)} countries ({', '.join(countries)})...")
+
+    # gethostbyname is a blocking libc call with no timeout parameter, so run
+    # resolutions in a bounded pool: 20 workers x 3s socket timeout keeps a
+    # dead resolver from stalling the daily cron.
+    socket.setdefaulttimeout(DNS_TIMEOUT)
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        resolved = list(pool.map(resolve_to_ip, (e["ioc"] for e in iocs)))
+
+    matches = find_matches(iocs, resolved, networks)
 
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(matches, indent=2))

@@ -63,6 +63,17 @@ python scripts/generate_digest.py
 open docs/index.html docs/digest.html   # or: python -m http.server -d docs
 ```
 
+## Tests
+
+Offline unit tests (stdlib, no keys, no network):
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+CI runs them before every scheduled fetch, so a broken cross-reference step
+fails the run instead of silently publishing an empty dashboard.
+
 ## Deploy on GitHub
 
 1. Push this repo to GitHub.

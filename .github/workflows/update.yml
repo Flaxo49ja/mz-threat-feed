@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Offline tests
+        run: python -m unittest discover -s tests -v
+
       - name: Refresh SADC ASN prefixes (weekly is enough, but cheap to run daily)
         run: python scripts/fetch_prefixes.py
 
