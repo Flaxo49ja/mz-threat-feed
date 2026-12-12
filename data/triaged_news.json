@@ -1,5 +1,84 @@
 [
   {
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "source": "The Hacker News",
+    "date": "2026-12-12",
+    "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "The Hacker News",
+    "date": "2026-12-12",
+    "excerpt": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "breach"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "source": "The Hacker News",
+    "date": "2026-12-12",
+    "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "credential",
+        "attackers"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "source": "The Hacker News",
+    "date": "2026-12-12",
+    "excerpt": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Affects windows \u2014 widely deployed in under-resourced organizations \u2014 via bec, backdoor.",
+      "category": "other",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.",
+      "why_it_matters_africa": "If you run windows, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "windows",
+        "bec",
+        "backdoor"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "source": "The Hacker News",
@@ -224,83 +303,59 @@
     "backend": "heuristic"
   },
   {
-    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-    "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-    "source": "The Hacker News",
-    "date": "2026-12-10",
-    "excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "source": "BleepingComputer",
+    "date": "2026-12-12",
+    "excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "active-exploitation",
-        "exploited"
+        "data-breach",
+        "breach"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-    "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-    "source": "The Hacker News",
-    "date": "2026-12-10",
-    "excerpt": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "source": "BleepingComputer",
+    "date": "2026-12-12",
+    "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
     "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects linux \u2014 widely deployed in under-resourced organizations \u2014 via rce, malware.",
-      "category": "vulnerability",
-      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories.",
-      "why_it_matters_africa": "If you run linux, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "linux",
-        "rce",
-        "malware"
+        "aws"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-    "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-    "source": "The Hacker News",
-    "date": "2026-12-10",
-    "excerpt": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "source": "BleepingComputer",
+    "date": "2026-12-12",
+    "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
     "triage": {
       "relevant": true,
-      "relevance_reason": "Affects python \u2014 widely deployed in under-resourced organizations \u2014 via unpatched, attackers.",
-      "category": "vulnerability",
-      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.",
-      "why_it_matters_africa": "If you run python, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "relevance_reason": "Attack activity against financial-sector organizations, the same targets common across SADC.",
+      "category": "other",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps.",
+      "why_it_matters_africa": "If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
       "countries": [],
       "suggested_tags": [
-        "python",
-        "unpatched",
-        "attackers"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-    "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-    "source": "The Hacker News",
-    "date": "2026-12-10",
-    "excerpt": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects linux \u2014 widely deployed in under-resourced organizations \u2014 via unpatched.",
-      "category": "vulnerability",
-      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder.",
-      "why_it_matters_africa": "If you run linux, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "linux",
-        "unpatched"
+        "credential"
       ]
     },
     "backend": "heuristic"
@@ -544,59 +599,20 @@
     "backend": "heuristic"
   },
   {
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "source": "BleepingComputer",
-    "date": "2026-12-10",
-    "excerpt": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "source": "SecurityWeek",
+    "date": "2026-12-12",
+    "excerpt": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "threat-actors"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "source": "BleepingComputer",
-    "date": "2026-12-10",
-    "excerpt": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Attack activity against utilities-sector organizations, the same targets common across SADC.",
-      "category": "other",
-      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
-      "why_it_matters_africa": "If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "malware"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "date": "2026-12-10",
-    "excerpt": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "zero-day",
-        "exploited"
+        "news"
       ]
     },
     "backend": "heuristic"
@@ -777,16 +793,35 @@
     "backend": "heuristic"
   },
   {
-    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-    "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-    "source": "SecurityWeek",
+    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+    "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "source": "The Record",
     "date": "2026-12-11",
-    "excerpt": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+    "excerpt": "The report focuses on the agency\u2019s Continuous Diagnostics and Mitigation (CDM) program, which provides \u201ccontinuous monitoring, diagnostic and mitigation tools to strengthen the security posture\u201d of covered federal agencies\u2019 systems and computer networks.",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+      "summary": "The report focuses on the agency\u2019s Continuous Diagnostics and Mitigation (CDM) program, which provides \u201ccontinuous monitoring, diagnostic and mitigation tools to strengthen the security posture\u201d of covered federal agencies\u2019 systems and computer networks.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+    "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "source": "The Record",
+    "date": "2026-12-11",
+    "excerpt": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "category": "other",
+      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
@@ -848,44 +883,6 @@
       "countries": [],
       "suggested_tags": [
         "exploited",
-        "breach"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-    "link": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-    "source": "The Record",
-    "date": "2026-12-11",
-    "excerpt": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-    "link": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-    "source": "The Record",
-    "date": "2026-12-11",
-    "excerpt": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
         "breach"
       ]
     },
@@ -956,25 +953,6 @@
     "backend": "heuristic"
   },
   {
-    "title": "Trump's AI task force summons CEOs for cybersecurity roundtable - Business Insider Africa",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDJuVmpuTm5ubjUxVGJpU2NiWVMyUC1SRWVIYmNSd2JjZWlfbXdVb183QzJsVV9LWTNtN1pFRmFNVWkwbHVqRk45VGtpeEUwRDNMUG11TFpXYkxfRGpOU2hTNGVTaXRITzJQS1VwbHo5VHJwaXZvOHptaW1oSkdRdUpRbktlMENleHB1TlN3MmlHZUtHbTRYc1NMa3NMY2Z1b1h1X1pmV2RHVkM2SGtyc3pILTk?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-09",
-    "excerpt": "Trump's AI task force summons CEOs for cybersecurity roundtable Business Insider Africa",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
-      "category": "other",
-      "summary": "Trump's AI task force summons CEOs for cybersecurity roundtable Business Insider Africa",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "africa"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
     "title": "South Africa's Transnet declares force majeure after cybersecurity incident - TradingView",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT3hGbF9PWFUtZWVrcGdLbFN5NEM1ak12aG9ZZGJ4RWF1T3FOem5kOHlqa0ZLQ2E1UDZlWW83T01YZ3RvNU96YVZUcjdxdk5OMzlwWXAwRWl6OTdoeFhSLVJMTUp2Ny1uWGFjM0R3T0JrMHdsRWJhaWhJbUVoamxlUXZGU0x4TzhrZ0RJSE5OYW9XZDlJZ1VIMEd0UTBYWUNMQ0lqQjd6QnZqVkVLNEFKNFpVeVRUbnFYU0x6eDctdzQ0LVdlLVNTS2ZkNVFWWnRjczRCR2h6OEEwUXRHc1E?oc=5",
     "source": "Google News: Africa cybersecurity",
@@ -997,21 +975,20 @@
     "backend": "heuristic"
   },
   {
-    "title": "Al Akhawayn launches African cybersecurity clinic initiative in Ifrane - Yabiladi.com",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGZDbEFmMmwwQ2FkSWVSeDRiZ2VCdk9IUU1reTRoWTVrTDdkRjZfelV5QTBlOTFIbkJLOG8zVUM2VUVBMGJlT3FhYnFsVFR1LWE2NHZiTDFiMlVObFVQR2NDeUF1dzZDT0xkZnF4WndmNG9Od0lrSUJ0X3kzWXRFajF1RXJZUTF0QUZ2bUFUNW1CVzNaZEwxeW92b2l2bF9r?oc=5",
+    "title": "Worst-hit Africa exceeds global average in cyber attacks - CAJ News Africa",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVXo0WVRoYXVhZVNEeENOeE1PWTlPRklYRjZjb1M2QkFkQW1VLUg4MGdsel9lRzNRLXU4c0RFV3B5QWNiU3VQZmo4NFpYel91djg0b25MM3RRa2pMREtrUm5lcVdfbDlWSVAzTHdyX1otMUFpRTNZYl9PSFlzYlZxYW82WDdTWl9ucVpNVkwwOWNHcERXdmx5bGln?oc=5",
     "source": "Google News: Africa cybersecurity",
     "date": "2026-12-09",
-    "excerpt": "Al Akhawayn launches African cybersecurity clinic initiative in Ifrane Yabiladi.com",
+    "excerpt": "Worst-hit Africa exceeds global average in cyber attacks CAJ News Africa",
     "triage": {
-      "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "relevant": true,
+      "relevance_reason": "Security story involving africa, directly relevant to the region.",
       "category": "other",
-      "summary": "Al Akhawayn launches African cybersecurity clinic initiative in Ifrane Yabiladi.com",
-      "why_it_matters_africa": "",
+      "summary": "Worst-hit Africa exceeds global average in cyber attacks CAJ News Africa",
+      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
       "countries": [],
       "suggested_tags": [
-        "africa",
-        "african"
+        "africa"
       ]
     },
     "backend": "heuristic"
@@ -1032,25 +1009,6 @@
       "suggested_tags": [
         "africa",
         "breach"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Worst-hit Africa exceeds global average in cyber attacks - CAJ News Africa",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVXo0WVRoYXVhZVNEeENOeE1PWTlPRklYRjZjb1M2QkFkQW1VLUg4MGdsel9lRzNRLXU4c0RFV3B5QWNiU3VQZmo4NFpYel91djg0b25MM3RRa2pMREtrUm5lcVdfbDlWSVAzTHdyX1otMUFpRTNZYl9PSFlzYlZxYW82WDdTWl9ucVpNVkwwOWNHcERXdmx5bGln?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-09",
-    "excerpt": "Worst-hit Africa exceeds global average in cyber attacks CAJ News Africa",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving africa, directly relevant to the region.",
-      "category": "other",
-      "summary": "Worst-hit Africa exceeds global average in cyber attacks CAJ News Africa",
-      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
-      "countries": [],
-      "suggested_tags": [
-        "africa"
       ]
     },
     "backend": "heuristic"
@@ -1078,16 +1036,16 @@
     "backend": "heuristic"
   },
   {
-    "title": "When the banks go offline: Why Africa must prepare for a national cyber resilience era - Business News Nigeria",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNmRMMHk2NnNPQnF0ekttMWw5S1VDLUJHQ21CdW1oMHhOeWc4LXlVX2Q0U0pRMTlmZVNPWGJ6UXJuREV4enh3cHUtMnctMFRiWDZsdGdyWnpOS3pUY3ctcXdFYTlnZHVkekpsbGFmTFduTWNpTzczcDJ4V1R3X2NkaEtGaUswSFVOWGRyOVFhMndjb2pQUUl4WjZnWnhHYWt2ZUFkaHZnYkUyMkNGVXdfc0M2YzU2T0VUanZ4b2tqWQ?oc=5",
+    "title": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa - LEADERSHIP Newspapers",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2RxN3RfZXVoZHlOZmNvZFNUNFJYVW9HM3ZpUm1MZ05jS0NoWWU4elhPRUF4QzRsOHphZEEzdjRCSmRiMUt2QWU0Rk93VTVPRWoxVHd4NmNZMHRUZTNKWklOTEMtRUswVXdfeHkydGlHUXQyVndmSDNiUnJ2YTB2a0lBckxJWmNEUGdhbjJqWkJvR2ZWTV9yQ1VUSFhoUQ?oc=5",
     "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-06",
-    "excerpt": "When the banks go offline: Why Africa must prepare for a national cyber resilience era Business News Nigeria",
+    "date": "2026-12-10",
+    "excerpt": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa LEADERSHIP Newspapers",
     "triage": {
       "relevant": true,
       "relevance_reason": "Security story involving africa, nigeria, directly relevant to the region.",
       "category": "other",
-      "summary": "When the banks go offline: Why Africa must prepare for a national cyber resilience era Business News Nigeria",
+      "summary": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa LEADERSHIP Newspapers",
       "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
       "countries": [
         "NE",
