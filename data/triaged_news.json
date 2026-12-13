@@ -1,5 +1,24 @@
 [
   {
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "source": "The Hacker News",
+    "date": "2026-12-13",
+    "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "phishing"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "source": "The Hacker News",
@@ -282,22 +301,20 @@
     "backend": "heuristic"
   },
   {
-    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-    "source": "The Hacker News",
-    "date": "2026-12-10",
-    "excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "source": "BleepingComputer",
+    "date": "2026-12-13",
+    "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
     "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects fortinet \u2014 widely deployed in under-resourced organizations \u2014 via active exploitation, exploitation.",
-      "category": "vulnerability",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.",
-      "why_it_matters_africa": "If you run fortinet, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "fortinet",
-        "active-exploitation",
-        "exploitation"
+        "news"
       ]
     },
     "backend": "heuristic"
@@ -573,27 +590,6 @@
       "suggested_tags": [
         "breach",
         "attackers"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-    "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-    "source": "BleepingComputer",
-    "date": "2026-12-10",
-    "excerpt": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects fortinet, fortigate \u2014 widely deployed in under-resourced organizations \u2014 via ransomware, credential.",
-      "category": "ransomware",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "why_it_matters_africa": "If you run fortinet, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "fortinet",
-        "ransomware",
-        "credential"
       ]
     },
     "backend": "heuristic"
@@ -932,6 +928,25 @@
     "backend": "heuristic"
   },
   {
+    "title": "Trump's AI task force summons CEOs for cybersecurity roundtable - Business Insider Africa",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDJuVmpuTm5ubjUxVGJpU2NiWVMyUC1SRWVIYmNSd2JjZWlfbXdVb183QzJsVV9LWTNtN1pFRmFNVWkwbHVqRk45VGtpeEUwRDNMUG11TFpXYkxfRGpOU2hTNGVTaXRITzJQS1VwbHo5VHJwaXZvOHptaW1oSkdRdUpRbktlMENleHB1TlN3MmlHZUtHbTRYc1NMa3NMY2Z1b1h1X1pmV2RHVkM2SGtyc3pILTk?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-09",
+    "excerpt": "Trump's AI task force summons CEOs for cybersecurity roundtable Business Insider Africa",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "category": "other",
+      "summary": "Trump's AI task force summons CEOs for cybersecurity roundtable Business Insider Africa",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "africa"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
     "title": "Mozambique Assesses National Cybersecurity Incident Response Capabilities - We are Tech",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2o4NGNCak9xQURPNXQ5aUR6SGdBbHRpWXdNMUgybWR1MXBfZGUzUlJEUUI1SVo1RndJRjRCQU8wQnVjNkJ1WDFWMjdvLUJ5bmRvUzVZSW1XNllCbmFHVW1uV1BGVlo1THpBVFZYZk4yRFdmaU9Zc0lURlpkOG9YNFh3amZVaW9jNWotT1M4MVNUX3hwaDZwRFJGRjA0eEtZdlRoZnNUdHNHN2ZteFlkSFFRQW1TU2UydlpzMEV0c2xYSWY5ZU1mNHBOQzgyZlBLLVE?oc=5",
     "source": "Google News: Africa cybersecurity",
@@ -953,23 +968,20 @@
     "backend": "heuristic"
   },
   {
-    "title": "South Africa's Transnet declares force majeure after cybersecurity incident - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT3hGbF9PWFUtZWVrcGdLbFN5NEM1ak12aG9ZZGJ4RWF1T3FOem5kOHlqa0ZLQ2E1UDZlWW83T01YZ3RvNU96YVZUcjdxdk5OMzlwWXAwRWl6OTdoeFhSLVJMTUp2Ny1uWGFjM0R3T0JrMHdsRWJhaWhJbUVoamxlUXZGU0x4TzhrZ0RJSE5OYW9XZDlJZ1VIMEd0UTBYWUNMQ0lqQjd6QnZqVkVLNEFKNFpVeVRUbnFYU0x6eDctdzQ0LVdlLVNTS2ZkNVFWWnRjczRCR2h6OEEwUXRHc1E?oc=5",
+    "title": "Why is Burry shorting Palo Alto, CrowdStrike stocks despite the cybersecurity rally? - Invezz",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQME1JcFF4cjRTaGZjdU4tLVVNSmpKRU9yUjFPMTJCMXNlMDg1RXZQckQ3LWlPbTNpblIwU0t1MnBKbi1hLXlvVlRXMmNYSFZoV0pmZjlOLWstRUpPcGw4Sm5DUXNSbENPMWxoNG84WkZfZ3NSU2hhNDk4X3FKTFZQQ3RoNl9EemxKLUNyRE9GZE9LQi1zcDEybWNoWXUxbEV4MjJMbjhzd3FLM3JVNGhuQlNsN1ZjMDVFbFVlRmJn?oc=5",
     "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-06",
-    "excerpt": "South Africa's Transnet declares force majeure after cybersecurity incident TradingView",
+    "date": "2026-12-09",
+    "excerpt": "Why is Burry shorting Palo Alto, CrowdStrike stocks despite the cybersecurity rally? Invezz",
     "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving africa, south africa, directly relevant to the region.",
+      "relevant": false,
+      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
       "category": "other",
-      "summary": "South Africa's Transnet declares force majeure after cybersecurity incident TradingView",
-      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
-      "countries": [
-        "ZA"
-      ],
+      "summary": "Why is Burry shorting Palo Alto, CrowdStrike stocks despite the cybersecurity rally? Invezz",
+      "why_it_matters_africa": "",
+      "countries": [],
       "suggested_tags": [
-        "africa",
-        "south africa"
+        "news"
       ]
     },
     "backend": "heuristic"
@@ -1009,51 +1021,6 @@
       "suggested_tags": [
         "africa",
         "breach"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Transnet force majeure: Cyber threat disrupts operations at South Africa's ports - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ud0xULXFORVJPOUtDc0Q1b09GRXlIcXZwV1MzM19PVy1vZ0pLQ0FXVGZXY2xlS1A2WGZhcVBld0dhdkQyZzJiNWRfWVZ5b1Y0ek5ic2JhTHhsbmM?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-07",
-    "excerpt": "Transnet force majeure: Cyber threat disrupts operations at South Africa's ports BBC",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving africa, south africa, directly relevant to the region.",
-      "category": "other",
-      "summary": "Transnet force majeure: Cyber threat disrupts operations at South Africa's ports BBC",
-      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
-      "countries": [
-        "ZA"
-      ],
-      "suggested_tags": [
-        "africa",
-        "south africa"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa - LEADERSHIP Newspapers",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2RxN3RfZXVoZHlOZmNvZFNUNFJYVW9HM3ZpUm1MZ05jS0NoWWU4elhPRUF4QzRsOHphZEEzdjRCSmRiMUt2QWU0Rk93VTVPRWoxVHd4NmNZMHRUZTNKWklOTEMtRUswVXdfeHkydGlHUXQyVndmSDNiUnJ2YTB2a0lBckxJWmNEUGdhbjJqWkJvR2ZWTV9yQ1VUSFhoUQ?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-10",
-    "excerpt": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa LEADERSHIP Newspapers",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving africa, nigeria, directly relevant to the region.",
-      "category": "other",
-      "summary": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa LEADERSHIP Newspapers",
-      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
-      "countries": [
-        "NE",
-        "NG"
-      ],
-      "suggested_tags": [
-        "africa",
-        "nigeria"
       ]
     },
     "backend": "heuristic"
