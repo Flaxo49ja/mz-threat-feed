@@ -1,5 +1,144 @@
 [
   {
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "linux"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Rebuild the planet",
+    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and company I\u2019ve talked to with frontier access is staring at a wall. We are too. We\u2019re finding more terrible vulnerabilities than we know how to upstream, and they\u2019re coming in",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Affects gitlab \u2014 widely deployed in under-resourced organizations \u2014 via exploited, cve-.",
+      "category": "vulnerability",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.",
+      "why_it_matters_africa": "If you run gitlab, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "gitlab",
+        "exploited",
+        "cve-"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "cve-",
+        "threat-actors"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "rust"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Affects oracle \u2014 widely deployed in under-resourced organizations \u2014 via attackers.",
+      "category": "other",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".",
+      "why_it_matters_africa": "If you run oracle, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "oracle",
+        "attackers"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "source": "The Hacker News",
+    "date": "2026-12-16",
+    "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Affects vmware, vcenter \u2014 widely deployed in under-resourced organizations \u2014 via active exploitation, exploited.",
+      "category": "vulnerability",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+      "why_it_matters_africa": "If you run vmware, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "vmware",
+        "active-exploitation",
+        "exploited"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
     "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
     "source": "The Hacker News",
@@ -161,118 +300,35 @@
     "backend": "heuristic"
   },
   {
-    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects cisco, microsoft 365 \u2014 widely deployed in under-resourced organizations \u2014 via attackers.",
-      "category": "policy_regulation",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio.",
-      "why_it_matters_africa": "If you run cisco, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [
-        "ML"
-      ],
-      "suggested_tags": [
-        "cisco",
-        "attackers"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+    "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16",
+    "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation.",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "ransomware"
+        "exploited"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin\u2019s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user\u2019s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company\u2019s own bots to",
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16",
+    "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.",
-      "why_it_matters_africa": "",
-      "countries": [
-        "ML"
-      ],
-      "suggested_tags": [
-        "attackers"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "zero-day"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects windows, macos \u2014 widely deployed in under-resourced organizations \u2014 via malware, threat actors.",
-      "category": "policy_regulation",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
-      "why_it_matters_africa": "If you run windows, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "windows",
-        "malware",
-        "threat-actors"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-    "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.",
+      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
@@ -282,21 +338,78 @@
     "backend": "heuristic"
   },
   {
-    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "excerpt": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16",
+    "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
     "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects windows \u2014 widely deployed in under-resourced organizations \u2014 via malware.",
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it.",
-      "why_it_matters_africa": "If you run windows, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "windows",
-        "malware"
+        "windows"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16",
+    "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16",
+    "excerpt": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Affects vmware \u2014 widely deployed in under-resourced organizations \u2014 via ransomware.",
+      "category": "ransomware",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "why_it_matters_africa": "If you run vmware, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "vmware",
+        "ransomware"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16",
+    "excerpt": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Attack activity against financial-sector organizations, the same targets common across SADC.",
+      "category": "breach",
+      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "why_it_matters_africa": "If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "breach"
       ]
     },
     "backend": "heuristic"
@@ -342,7 +455,7 @@
   },
   {
     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
     "source": "BleepingComputer",
     "date": "2026-12-15",
     "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
@@ -477,124 +590,177 @@
     "backend": "heuristic"
   },
   {
-    "title": "Barnes & Noble discloses data breach exposing customer info",
-    "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-    "source": "BleepingComputer",
-    "date": "2026-12-15",
-    "excerpt": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "data-breach",
-        "breach"
+        "cve-",
+        "credential"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-    "source": "BleepingComputer",
-    "date": "2026-12-14",
-    "excerpt": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+    "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
     "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects wordpress, java \u2014 widely deployed in under-resourced organizations \u2014 via backdoor.",
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "why_it_matters_africa": "If you run wordpress, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [
-        "ML"
-      ],
-      "suggested_tags": [
-        "wordpress",
-        "backdoor"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Official Windows Mailbird installer compromised to push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-    "source": "BleepingComputer",
-    "date": "2026-12-14",
-    "excerpt": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Affects windows \u2014 widely deployed in under-resourced organizations \u2014 via malware, attackers.",
-      "category": "other",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "why_it_matters_africa": "If you run windows, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "windows",
-        "malware",
-        "attackers"
+        "oracle"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-    "source": "BleepingComputer",
-    "date": "2026-12-14",
-    "excerpt": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "category": "other",
+      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "Attackers exploited NemesIIS on one of Trend Micro\u2019s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Attackers exploited NemesIIS on one of Trend Micro\u2019s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "exploited",
+        "hacked"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+    "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "exploited",
+        "cve-"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+    "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "The cyberattacks across the country hit several states\u2019 unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "The cyberattacks across the country hit several states\u2019 unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "zero-day",
+        "exploited"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+    "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+    "source": "SecurityWeek",
+    "date": "2026-12-16",
+    "excerpt": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
     "triage": {
       "relevant": true,
-      "relevance_reason": "Affects python \u2014 widely deployed in under-resourced organizations \u2014 via bec, unpatched.",
+      "relevance_reason": "Affects vmware, vcenter \u2014 widely deployed in under-resourced organizations \u2014 via exploited.",
       "category": "vulnerability",
-      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-      "why_it_matters_africa": "If you run python, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+      "why_it_matters_africa": "If you run vmware, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
       "countries": [],
       "suggested_tags": [
-        "python",
-        "bec",
-        "unpatched"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-    "source": "BleepingComputer",
-    "date": "2026-12-14",
-    "excerpt": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "ransomware"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Backup is now a security control: Building the 2027 MSP stack",
-    "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-    "source": "BleepingComputer",
-    "date": "2026-12-14",
-    "excerpt": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "ransomware",
-        "attackers"
+        "vmware",
+        "exploited"
       ]
     },
     "backend": "heuristic"
@@ -619,16 +785,16 @@
     "backend": "heuristic"
   },
   {
-    "title": "Aurascape Raises $55 Million in Series B Funding",
-    "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+    "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+    "link": "https://therecord.media/czech-republic-cyberattack-babis",
+    "source": "The Record",
+    "date": "2026-12-16",
+    "excerpt": "Czech Prime Minister Andrej Babi\u0161 said a cyberattack last week on the country's Interior Ministry was a \u201csystemic failure\u201d that could have inflicted major damage.",
     "triage": {
       "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+      "summary": "Czech Prime Minister Andrej Babi\u0161 said a cyberattack last week on the country's Interior Ministry was a \u201csystemic failure\u201d that could have inflicted major damage.",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
@@ -638,254 +804,122 @@
     "backend": "heuristic"
   },
   {
-    "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
-    "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores appeared first on SecurityWeek .",
+    "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+    "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+    "source": "The Record",
+    "date": "2026-12-16",
+    "excerpt": "Britain\u2019s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people \u2014 including children\u2019s mental health records, genetic test results and sexual health information.",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores appeared first on SecurityWeek .",
+      "summary": "Britain\u2019s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people \u2014 including children\u2019s mental health records, genetic test results and sexual health information.",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "bec",
+        "ransomware"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+    "link": "https://therecord.media/nemesiis-autohunt",
+    "source": "The Record",
+    "date": "2026-12-16",
+    "excerpt": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "malware"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+    "link": "https://therecord.media/trend-micro-nemesiis-breach",
+    "source": "The Record",
+    "date": "2026-12-16",
+    "excerpt": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro\u2019s partner portal, the Japanese cybersecurity company said Tuesday.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro\u2019s partner portal, the Japanese cybersecurity company said Tuesday.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "exploited",
         "breach"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-    "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "The Union sanctioned three individuals and a cyber unit within Iran\u2019s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+    "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+    "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+    "source": "The Record",
+    "date": "2026-12-16",
+    "excerpt": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company\u2019s network, according to new research by Slovak cybersecurity firm ESET.",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "The Union sanctioned three individuals and a cyber unit within Iran\u2019s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+      "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company\u2019s network, according to new research by Slovak cybersecurity firm ESET.",
       "why_it_matters_africa": "",
       "countries": [],
       "suggested_tags": [
-        "news"
+        "malware"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-    "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "hacked"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-    "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+    "title": "EAC and Expertise France Partner to Strengthen Regional Cybersecurity in East Africa - TechAfrica News",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUNBNWlNVzdmanNMRHVVVVM4VUc1Q1F1STZ5cHRtOHlDbzR5TWp1T1pFSi1zaTAyTzRTQTZDQUlPeDRfNE1MYXRRWWt0NG5feFl6QTRJTkFrZEpiUGRYeTN2emdraV9Obmx1S3R1UlR6ck1qOWtfT1hPajVUYmJycVZrUnE0RlVMcDR2bW50Q0djVU1FQ3JQS1hR?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-16",
+    "excerpt": "EAC and Expertise France Partner to Strengthen Regional Cybersecurity in East Africa TechAfrica News",
     "triage": {
       "relevant": true,
-      "relevance_reason": "Affects macos, chrome \u2014 widely deployed in under-resourced organizations \u2014 via remote code, exploited.",
-      "category": "vulnerability",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-      "why_it_matters_africa": "If you run macos, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "macos",
-        "remote-code",
-        "exploited"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Webinar Today: Testing and Verifying AI Agents",
-    "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "From Policy to Proof: Inside Legora\u2019s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "relevance_reason": "Security story involving africa, directly relevant to the region.",
       "category": "other",
-      "summary": "From Policy to Proof: Inside Legora\u2019s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
-      "why_it_matters_africa": "",
+      "summary": "EAC and Expertise France Partner to Strengthen Regional Cybersecurity in East Africa TechAfrica News",
+      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
       "countries": [],
       "suggested_tags": [
-        "news"
+        "africa"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-    "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+    "title": "Nigeria's immigration breach exposed Africa's cyber gap. Can homegrown security firms close it - Techpoint Africa",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdVBLRVY0SU5sUTM4U0JmWTctV0tKY1p6LXJvVW85SWU1X3JIZzk1MkFUS21lUm5QdXhHN0ptQjJWQVB2eXNTMXVUZTFST2wyamtzQzVORlFVczE5VHlPVVJ3blVidjdoVkVyZGswQlI?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-16",
+    "excerpt": "Nigeria's immigration breach exposed Africa's cyber gap. Can homegrown security firms close it Techpoint Africa",
     "triage": {
       "relevant": true,
-      "relevance_reason": "Attack activity against government-sector organizations, the same targets common across SADC.",
-      "category": "vulnerability",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
-      "why_it_matters_africa": "If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "zero-day"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-    "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "ransomware"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel",
-    "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-    "source": "SecurityWeek",
-    "date": "2026-12-15",
-    "excerpt": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-    "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-    "source": "The Record",
-    "date": "2026-12-15",
-    "excerpt": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-    "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-    "source": "The Record",
-    "date": "2026-12-15",
-    "excerpt": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now \u201coperational and stable.\u201d",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now \u201coperational and stable.\u201d",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "exposed"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
-    "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
-    "source": "The Record",
-    "date": "2026-12-15",
-    "excerpt": "A report to the SEC by RadNet lists three incidents in October, November and December \u2014 each of which likely exposed patient data.",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Attack activity against healthcare-sector organizations, the same targets common across SADC.",
-      "category": "other",
-      "summary": "A report to the SEC by RadNet lists three incidents in October, November and December \u2014 each of which likely exposed patient data.",
-      "why_it_matters_africa": "If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
-      "countries": [],
-      "suggested_tags": [
-        "exposed"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
-    "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-    "source": "The Record",
-    "date": "2026-12-15",
-    "excerpt": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-    "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
-    "source": "The Record",
-    "date": "2026-12-14",
-    "excerpt": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group\u2019s operation this weekend.",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving morocco, directly relevant to the region.",
-      "category": "ransomware",
-      "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group\u2019s operation this weekend.",
-      "why_it_matters_africa": "Regional story: organizations in Morocco should check whether the described exposure or technique applies to their own systems.",
+      "relevance_reason": "Security story involving africa, nigeria, directly relevant to the region.",
+      "category": "breach",
+      "summary": "Nigeria's immigration breach exposed Africa's cyber gap. Can homegrown security firms close it Techpoint Africa",
+      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
       "countries": [
-        "MA"
+        "NE",
+        "NG"
       ],
       "suggested_tags": [
-        "morocco",
-        "ransomware"
+        "africa",
+        "nigeria",
+        "breach",
+        "exposed"
       ]
     },
     "backend": "heuristic"
@@ -905,28 +939,6 @@
       "countries": [],
       "suggested_tags": [
         "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "East African Community and Expertise France join hands to Advance Cybersecurity in the region - The Tanzania Times",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1pWNGxaVzBudUMzUXJMTXNIWU13NlZwZThURUdIRVdOb253NXhYYW1ONktpeWotU0h2a0JpamZINWpvMDA5eWRkaWNTQjZXTkV0R2RhaVZBejlIMkhoTDcwazFrQVF5TDE5N3ZhOUthQldhVkZ2a0FmUDZ6ek5OemJmYnJrM3JMZ0FZRFRwLU5zUGNHNG9uSEE0cExCaklTaXM4eDVwZlF6blBwenVhazZFX3dLcFNmNXh4Mg?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-15",
-    "excerpt": "East African Community and Expertise France join hands to Advance Cybersecurity in the region The Tanzania Times",
-    "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving africa, african, directly relevant to the region.",
-      "category": "other",
-      "summary": "East African Community and Expertise France join hands to Advance Cybersecurity in the region The Tanzania Times",
-      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
-      "countries": [
-        "TZ"
-      ],
-      "suggested_tags": [
-        "africa",
-        "african"
       ]
     },
     "backend": "heuristic"
@@ -956,6 +968,28 @@
     "backend": "heuristic"
   },
   {
+    "title": "East African Community and Expertise France join hands to Advance Cybersecurity in the region - The Tanzania Times",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1pWNGxaVzBudUMzUXJMTXNIWU13NlZwZThURUdIRVdOb253NXhYYW1ONktpeWotU0h2a0JpamZINWpvMDA5eWRkaWNTQjZXTkV0R2RhaVZBejlIMkhoTDcwazFrQVF5TDE5N3ZhOUthQldhVkZ2a0FmUDZ6ek5OemJmYnJrM3JMZ0FZRFRwLU5zUGNHNG9uSEE0cExCaklTaXM4eDVwZlF6blBwenVhazZFX3dLcFNmNXh4Mg?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-15",
+    "excerpt": "East African Community and Expertise France join hands to Advance Cybersecurity in the region The Tanzania Times",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Security story involving africa, african, directly relevant to the region.",
+      "category": "other",
+      "summary": "East African Community and Expertise France join hands to Advance Cybersecurity in the region The Tanzania Times",
+      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
+      "countries": [
+        "TZ"
+      ],
+      "suggested_tags": [
+        "africa",
+        "african"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
     "title": "Mozambique Assesses National Cybersecurity Incident Response Capabilities - We are Tech",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2o4NGNCak9xQURPNXQ5aUR6SGdBbHRpWXdNMUgybWR1MXBfZGUzUlJEUUI1SVo1RndJRjRCQU8wQnVjNkJ1WDFWMjdvLUJ5bmRvUzVZSW1XNllCbmFHVW1uV1BGVlo1THpBVFZYZk4yRFdmaU9Zc0lURlpkOG9YNFh3amZVaW9jNWotT1M4MVNUX3hwaDZwRFJGRjA0eEtZdlRoZnNUdHNHN2ZteFlkSFFRQW1TU2UydlpzMEV0c2xYSWY5ZU1mNHBOQzgyZlBLLVE?oc=5",
     "source": "Google News: Africa cybersecurity",
@@ -977,39 +1011,195 @@
     "backend": "heuristic"
   },
   {
-    "title": "Trump's AI task force summons CEOs for cybersecurity roundtable - Business Insider Africa",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDJuVmpuTm5ubjUxVGJpU2NiWVMyUC1SRWVIYmNSd2JjZWlfbXdVb183QzJsVV9LWTNtN1pFRmFNVWkwbHVqRk45VGtpeEUwRDNMUG11TFpXYkxfRGpOU2hTNGVTaXRITzJQS1VwbHo5VHJwaXZvOHptaW1oSkdRdUpRbktlMENleHB1TlN3MmlHZUtHbTRYc1NMa3NMY2Z1b1h1X1pmV2RHVkM2SGtyc3pILTk?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-09",
-    "excerpt": "Trump's AI task force summons CEOs for cybersecurity roundtable Business Insider Africa",
+    "title": "Kenya 2027: Why Gachagua is keeping Kalonzo waiting while courting Sifuna",
+    "link": "https://www.theafricareport.com/439762/kenya-2027-why-gachagua-is-keeping-kalonzo-waiting-while-courting-sifuna/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Once seemingly committed to backing Wiper Party leader Kalonzo Musyoka for the presidency, Kenya\u2019s de facto opposition leader Rigathi Gachagua is increasingly courting Nairobi Senator Edwin Sifuna. But the former deputy president may have his own ambitions as he weighs which candidate to support against William Ruto in next year\u2019s polls.",
     "triage": {
       "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Trump's AI task force summons CEOs for cybersecurity roundtable Business Insider Africa",
+      "summary": "Once seemingly committed to backing Wiper Party leader Kalonzo Musyoka for the presidency, Kenya\u2019s de facto opposition leader Rigathi Gachagua is increasingly courting Nairobi Senator Edwin Sifuna. But the former deputy president may have his own ambitions as he weighs which candidate to support against William Ruto in next year\u2019s polls.",
       "why_it_matters_africa": "",
-      "countries": [],
+      "countries": [
+        "KE"
+      ],
       "suggested_tags": [
-        "africa"
+        "kenya",
+        "nairobi"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "Worst-hit Africa exceeds global average in cyber attacks - CAJ News Africa",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVXo0WVRoYXVhZVNEeENOeE1PWTlPRklYRjZjb1M2QkFkQW1VLUg4MGdsel9lRzNRLXU4c0RFV3B5QWNiU3VQZmo4NFpYel91djg0b25MM3RRa2pMREtrUm5lcVdfbDlWSVAzTHdyX1otMUFpRTNZYl9PSFlzYlZxYW82WDdTWl9ucVpNVkwwOWNHcERXdmx5bGln?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-09",
-    "excerpt": "Worst-hit Africa exceeds global average in cyber attacks CAJ News Africa",
+    "title": "Kemi Seba aides arrested over alleged plot to bribe his way out of South African jail",
+    "link": "https://www.theafricareport.com/439721/kemi-seba-aides-arrested-over-alleged-plot-to-bribe-his-way-out-of-south-african-jail/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Two lawyers and a senior figure in the activist\u2019s NGO were caught in a police sting in Pretoria. Investigators say the plan initially involved killing the officials handling Seba\u2019s case.",
     "triage": {
-      "relevant": true,
-      "relevance_reason": "Security story involving africa, directly relevant to the region.",
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Worst-hit Africa exceeds global average in cyber attacks CAJ News Africa",
-      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
-      "countries": [],
+      "summary": "Two lawyers and a senior figure in the activist\u2019s NGO were caught in a police sting in Pretoria. Investigators say the plan initially involved killing the officials handling Seba\u2019s case.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "ZA"
+      ],
       "suggested_tags": [
-        "africa"
+        "africa",
+        "african"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Paul Kagame denounces \u2018contempt\u2019 for Rwanda, which the EU wants to \u2018punish\u2019",
+    "link": "https://www.theafricareport.com/439759/paul-kagame-denounces-contempt-for-rwanda-which-the-eu-wants-to-punish/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Accused by the EU of exploiting the DRC\u2019s resources, Alice Uwase is to head a new ministry in Rwanda. At her swearing-in, Paul Kagame hit back, denouncing European \u201ccontempt\u201d.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Accused by the EU of exploiting the DRC\u2019s resources, Alice Uwase is to head a new ministry in Rwanda. At her swearing-in, Paul Kagame hit back, denouncing European \u201ccontempt\u201d.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "CD",
+        "RW"
+      ],
+      "suggested_tags": [
+        "rwanda"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Zineb Bentahila: Morocco sends discreet Washington powerbroker to Israel",
+    "link": "https://www.theafricareport.com/439736/zineb-bentahila-morocco-sends-discreet-washington-powerbroker-to-israel/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Zineb Bentahila spent a decade building ties with Washington\u2019s Jewish groups, think tanks and lawmakers. Now Mohammed VI has given her the kingdom\u2019s most delicate posting.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Zineb Bentahila spent a decade building ties with Washington\u2019s Jewish groups, think tanks and lawmakers. Now Mohammed VI has given her the kingdom\u2019s most delicate posting.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "MA"
+      ],
+      "suggested_tags": [
+        "morocco"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Chad claims victory as tribunal slashes Savannah Energy\u2019s $1bn ExxonMobil claim to $184m",
+    "link": "https://www.theafricareport.com/439709/chad-claims-victory-as-tribunal-slashes-savannah-energys-1bn-exxonmobil-claim-to-184m/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "The ruling, nearly four years after the company was ousted, leaves N\u2019Djamena\u2019s nationalisation of the oil assets intact, and both sides are already spinning the verdict",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "The ruling, nearly four years after the company was ousted, leaves N\u2019Djamena\u2019s nationalisation of the oil assets intact, and both sides are already spinning the verdict",
+      "why_it_matters_africa": "",
+      "countries": [
+        "TD"
+      ],
+      "suggested_tags": [
+        "news"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "China\u2019s lithium bet: Will Ghana repeat the mistakes of gold?",
+    "link": "https://www.theafricareport.com/439664/chinas-lithium-bet-will-ghana-repeat-the-mistakes-of-gold/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "As Chinese battery giant Huayou Cobalt bids to acquire Ghana\u2019s flagship Ewoyaa lithium mine, Accra faces a high-stakes balancing act between securing foreign capital and protecting local farmers and domestic industrial ambitions.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "As Chinese battery giant Huayou Cobalt bids to acquire Ghana\u2019s flagship Ewoyaa lithium mine, Accra faces a high-stakes balancing act between securing foreign capital and protecting local farmers and domestic industrial ambitions.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "GH"
+      ],
+      "suggested_tags": [
+        "ghana"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Frehiwot Tamiru, the operator-turned-minister charged with Digital Ethiopia 2030",
+    "link": "https://www.theafricareport.com/439647/frehiwot-tamiru-the-operator-turned-minister-charged-with-digital-ethiopia-2030/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Ethiopia\u2019s new minister of innovation and technology spent eight years turning the state telecom monopoly into a digital services group. Prime Minister Abiy Ahmed wants her to do the same for the whole economy.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Ethiopia\u2019s new minister of innovation and technology spent eight years turning the state telecom monopoly into a digital services group. Prime Minister Abiy Ahmed wants her to do the same for the whole economy.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "ET"
+      ],
+      "suggested_tags": [
+        "ethiopia"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Zimbabwe steps up payouts to European farmers as it courts Western creditors",
+    "link": "https://www.theafricareport.com/439629/zimbabwe-steps-up-payouts-to-european-farmers-as-it-courts-western-creditors/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Harare is increasing compensation payments to foreign investors while cutting the budget for upfront payments to its own dispossessed commercial farmers.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Harare is increasing compensation payments to foreign investors while cutting the budget for upfront payments to its own dispossessed commercial farmers.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "ZW"
+      ],
+      "suggested_tags": [
+        "zimbabwe",
+        "harare"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Nigeria 2027: Plateau\u2019s elites have lined up behind Tinubu. Its voters may not follow",
+    "link": "https://www.theafricareport.com/439427/nigeria-2027-plateaus-elites-have-lined-up-behind-tinubu-its-voters-may-not-follow/",
+    "source": "The Africa Report",
+    "date": "2026-12-16",
+    "excerpt": "Five weeks before Nigeria\u2019s presidential election, almost every power broker in Plateau State has rallied to Bola Tinubu. But in 2023, the state\u2019s voters ignored their elites and the killings that fuelled their anger have only grown worse.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Five weeks before Nigeria\u2019s presidential election, almost every power broker in Plateau State has rallied to Bola Tinubu. But in 2023, the state\u2019s voters ignored their elites and the killings that fuelled their anger have only grown worse.",
+      "why_it_matters_africa": "",
+      "countries": [
+        "NE",
+        "NG"
+      ],
+      "suggested_tags": [
+        "nigeria"
       ]
     },
     "backend": "heuristic"
@@ -1038,20 +1228,18 @@
     "backend": "heuristic"
   },
   {
-    "title": "Burkina Faso: How Ibrahim Traor\u00e9 sidelined his powerful spy chief",
-    "link": "https://www.theafricareport.com/439622/burkina-faso-how-ibrahim-traore-sidelined-his-powerful-spy-chief/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "No decree, no statement \u2014 but Oumarou Yabr\u00e9 no longer runs the ANR, and his allies are being purged one by one.",
+    "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+    "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-16",
+    "excerpt": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "No decree, no statement \u2014 but Oumarou Yabr\u00e9 no longer runs the ANR, and his allies are being purged one by one.",
+      "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
       "why_it_matters_africa": "",
-      "countries": [
-        "BF"
-      ],
+      "countries": [],
       "suggested_tags": [
         "news"
       ]
@@ -1059,91 +1247,18 @@
     "backend": "heuristic"
   },
   {
-    "title": "Nigeria: Lagos goes after billionaire Okeowo and wife over \u20a681m tax",
-    "link": "https://www.theafricareport.com/439119/nigeria-lagos-goes-after-billionaire-okeowo-and-wife-over-income-taxes/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "Nigeria President Bola Tinubu\u2019s tax reforms initiated at the beginning of the year are moving into gear with a number of high-profile revenue cases, including billionaire Oluwatumininu Okeowo.",
+    "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
+    "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-16",
+    "excerpt": "The Range, Sainsbury\u2019s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Nigeria President Bola Tinubu\u2019s tax reforms initiated at the beginning of the year are moving into gear with a number of high-profile revenue cases, including billionaire Oluwatumininu Okeowo.",
+      "summary": "The Range, Sainsbury\u2019s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
       "why_it_matters_africa": "",
-      "countries": [
-        "NE",
-        "NG"
-      ],
-      "suggested_tags": [
-        "nigeria",
-        "lagos"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "5 questions to understand Africa\u2019s participation in Trump\u2019s G20",
-    "link": "https://www.theafricareport.com/439525/5-questions-to-understand-africas-participation-in-trumps-g20/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "Jilted South Africa, the only African member state of the G20, suspect Nigerians and UN deal-making make for an entertaining global summit.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
-      "category": "other",
-      "summary": "Jilted South Africa, the only African member state of the G20, suspect Nigerians and UN deal-making make for an entertaining global summit.",
-      "why_it_matters_africa": "",
-      "countries": [
-        "NE",
-        "NG",
-        "ZA"
-      ],
-      "suggested_tags": [
-        "africa",
-        "african"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "The Zambia-Malawi-Mozambique Nacala corridor: Trump\u2019s Lobito?",
-    "link": "https://www.theafricareport.com/439523/the-zambia-malawi-mozambique-nacala-corridor-trumps-lobito/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "The US is seeking investors for the 1,000-mile logistics corridor that links landlocked Zambia and Malawi to southern Africa\u2019s deepest port in northern Mozambique. Can the Donald Trump administration and the African Union work together to close the continent\u2019s $100bn infrastructure gap?",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "The US is seeking investors for the 1,000-mile logistics corridor that links landlocked Zambia and Malawi to southern Africa\u2019s deepest port in northern Mozambique. Can the Donald Trump administration and the African Union work together to close the continent\u2019s $100bn infrastructure gap?",
-      "why_it_matters_africa": "",
-      "countries": [
-        "MW",
-        "MZ",
-        "ZM"
-      ],
-      "suggested_tags": [
-        "africa",
-        "african"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Burkina Faso\u2019s junta turns Chinese missiles on the skies above the Sahel",
-    "link": "https://www.theafricareport.com/439518/burkina-fasos-junta-turns-chinese-missiles-on-the-skies-above-the-sahel/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "Ibrahim Traor\u00e9\u2019s new air defence systems are useless against jihadists. They are aimed instead at foreign military aircraft that stray into his airspace \u2014 and at neighbours he accuses of hosting \u201cimperialist bases\u201d.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Ibrahim Traor\u00e9\u2019s new air defence systems are useless against jihadists. They are aimed instead at foreign military aircraft that stray into his airspace \u2014 and at neighbours he accuses of hosting \u201cimperialist bases\u201d.",
-      "why_it_matters_africa": "",
-      "countries": [
-        "BF"
-      ],
+      "countries": [],
       "suggested_tags": [
         "news"
       ]
@@ -1151,88 +1266,58 @@
     "backend": "heuristic"
   },
   {
-    "title": "Can a billionaire fix the Egyptian pyramids? Orascom\u2019s Giza gamble nears first profit",
-    "link": "https://www.theafricareport.com/439514/can-a-billionaire-fix-the-egyptian-pyramids-orascoms-giza-gamble-nears-first-profit/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "Seven years after Egypt handed the running of the Giza plateau to Naguib Sawiris\u2019s group, visitor numbers are climbing and the scams have gone. The state keeps every ticket sold, so how does Orascom make its money?",
+    "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+    "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-16",
+    "excerpt": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Seven years after Egypt handed the running of the Giza plateau to Naguib Sawiris\u2019s group, visitor numbers are climbing and the scams have gone. The state keeps every ticket sold, so how does Orascom make its money?",
+      "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
       "why_it_matters_africa": "",
-      "countries": [
-        "EG"
-      ],
+      "countries": [],
       "suggested_tags": [
-        "egypt"
+        "news"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "2,747 bills, 363 laws: Inside Nigeria\u2019s legislative bottleneck",
-    "link": "https://www.theafricareport.com/439353/2747-bills-363-laws-inside-nigerias-legislative-bottleneck/",
-    "source": "The Africa Report",
-    "date": "2026-12-15",
-    "excerpt": "Tinubu\u2019s macroeconomic reforms are done. The next phase runs through a National Assembly where most bills die in committee and the survivors can take a decade. A new tracker wants to shorten the odds.",
+    "title": "Nine in 10 Companies Report a Printer Compromise",
+    "link": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-16",
+    "excerpt": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Tinubu\u2019s macroeconomic reforms are done. The next phase runs through a National Assembly where most bills die in committee and the survivors can take a decade.",
+      "summary": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
       "why_it_matters_africa": "",
-      "countries": [
-        "NE",
-        "NG"
-      ],
+      "countries": [],
       "suggested_tags": [
-        "nigeria"
+        "news"
       ]
     },
     "backend": "heuristic"
   },
   {
-    "title": "Accra vs Lagos: Who wins the battle for Africa\u2019s Detty December entertainment crown?",
-    "link": "https://www.theafricareport.com/439275/accra-vs-lagos-who-wins-the-battle-for-africas-detty-december-entertainment-crown/",
-    "source": "The Africa Report",
-    "date": "2026-12-14",
-    "excerpt": "Lagos has the superstars, Accra the pull of ancestry. Both are chasing diaspora dollars and a bigger share of Africa\u2019s lucrative Christmas economy.",
+    "title": "Crypto Attacks Triple to Hit $9bn in Losses",
+    "link": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-16",
+    "excerpt": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
     "triage": {
       "relevant": false,
       "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
       "category": "other",
-      "summary": "Lagos has the superstars, Accra the pull of ancestry. Both are chasing diaspora dollars and a bigger share of Africa\u2019s lucrative Christmas economy.",
+      "summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
       "why_it_matters_africa": "",
-      "countries": [
-        "GH",
-        "NG"
-      ],
+      "countries": [],
       "suggested_tags": [
-        "africa",
-        "lagos"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Saddam Haftar\u2019s inner circle: The men who hold eastern Libya together",
-    "link": "https://www.theafricareport.com/439409/saddam-haftars-inner-circle-the-men-who-hold-eastern-libya-together/",
-    "source": "The Africa Report",
-    "date": "2026-12-14",
-    "excerpt": "As the field marshal\u2019s youngest son takes the reins, a coterie of militia commanders, in-laws and financiers will decide whether his rule lasts.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "As the field marshal\u2019s youngest son takes the reins, a coterie of militia commanders, in-laws and financiers will decide whether his rule lasts.",
-      "why_it_matters_africa": "",
-      "countries": [
-        "LY"
-      ],
-      "suggested_tags": [
-        "libya"
+        "news"
       ]
     },
     "backend": "heuristic"
@@ -1426,102 +1511,6 @@
       "countries": [],
       "suggested_tags": [
         "threat-actors"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "International Law Enforcement Dismantles Kazu Ransomware Operation",
-    "link": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-14",
-    "excerpt": "An international law enforcement effort led to the arrest of an individual linked to the Kazu ransomware group",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "An international law enforcement effort led to the arrest of an individual linked to the Kazu ransomware group",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "ransomware"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "UK Holds Largest Ever Cyber-Attack Exercise",
-    "link": "https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-14",
-    "excerpt": "Hundreds of experts recently gathered for four-and-a-half-day cyber-preparedness exercise",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Hundreds of experts recently gathered for four-and-a-half-day cyber-preparedness exercise",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
-    "link": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-14",
-    "excerpt": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
-    "link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-11",
-    "excerpt": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "sharepoint"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
-    "link": "https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-11",
-    "excerpt": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "active-exploitation",
-        "exploitation"
       ]
     },
     "backend": "heuristic"
