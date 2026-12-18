@@ -1,108 +1,192 @@
 [
   {
-    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in"
+  },
+  {
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "excerpt": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on"
+  },
+  {
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "excerpt": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is"
+  },
+  {
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "excerpt": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \""
+  },
+  {
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "excerpt": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances"
+  },
+  {
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "excerpt": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device"
+  },
+  {
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
     "source": "The Hacker News",
     "date": "2026-12-17",
-    "excerpt": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the"
+    "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart"
   },
   {
-    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
     "source": "The Hacker News",
     "date": "2026-12-17",
-    "excerpt": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked"
+    "excerpt": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off."
   },
   {
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "source": "The Hacker News",
     "date": "2026-12-17",
-    "excerpt": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves"
+    "excerpt": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been"
   },
   {
-    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
     "source": "The Hacker News",
     "date": "2026-12-17",
-    "excerpt": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that"
+    "excerpt": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,"
   },
   {
-    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
     "source": "The Hacker News",
     "date": "2026-12-17",
-    "excerpt": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached"
+    "excerpt": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are"
   },
   {
-    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
     "source": "The Hacker News",
     "date": "2026-12-17",
-    "excerpt": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability"
+    "excerpt": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells"
   },
   {
-    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
     "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to"
+    "date": "2026-12-17",
+    "excerpt": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval."
   },
   {
-    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
     "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in"
+    "date": "2026-12-17",
+    "excerpt": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of"
   },
   {
-    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
     "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the"
+    "date": "2026-12-17",
+    "excerpt": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling"
   },
   {
-    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-    "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts"
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-18",
+    "excerpt": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
   },
   {
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and"
+    "title": "1Password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "source": "BleepingComputer",
+    "date": "2026-12-18",
+    "excerpt": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]"
   },
   {
-    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement"
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
   },
   {
-    "title": "Rebuild the planet",
-    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and company I\u2019ve talked to with frontier access is staring at a wall. We are too. We\u2019re finding more terrible vulnerabilities than we know how to upstream, and they\u2019re coming in"
+    "title": "Redis suffers security breach exposing customer database backups",
+    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]"
   },
   {
-    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability"
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]"
   },
   {
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-    "source": "The Hacker News",
-    "date": "2026-12-16",
-    "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP"
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]"
+  },
+  {
+    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+    "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]"
+  },
+  {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]"
+  },
+  {
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]"
+  },
+  {
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
+  },
+  {
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
+  },
+  {
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17",
+    "excerpt": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]"
   },
   {
     "title": "New GhostBroker Android malware uses 133 exploits to root devices",
@@ -126,88 +210,53 @@
     "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
   },
   {
-    "title": "Hostelworld data breach exposes guest bookings, contact details",
-    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "source": "SecurityWeek",
+    "date": "2026-12-18",
+    "excerpt": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek ."
   },
   {
-    "title": "Resy dining reservation service taken offline after security incident",
-    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-18",
+    "excerpt": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance\u2019s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek ."
   },
   {
-    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17",
+    "excerpt": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek ."
   },
   {
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]"
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17",
+    "excerpt": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek ."
   },
   {
-    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]"
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17",
+    "excerpt": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek ."
   },
   {
-    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]"
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17",
+    "excerpt": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek ."
   },
   {
-    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]"
-  },
-  {
-    "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
-    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
-  },
-  {
-    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-    "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
-  },
-  {
-    "title": "Microsoft fixes Windows Hello issues caused by December updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]"
-  },
-  {
-    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]"
-  },
-  {
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "source": "BleepingComputer",
-    "date": "2026-12-16",
-    "excerpt": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]"
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17",
+    "excerpt": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek ."
   },
   {
     "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
@@ -231,130 +280,81 @@
     "excerpt": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek ."
   },
   {
-    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-    "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek ."
+    "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+    "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+    "source": "The Record",
+    "date": "2026-12-18",
+    "excerpt": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis."
   },
   {
-    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek ."
+    "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+    "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+    "source": "The Record",
+    "date": "2026-12-18",
+    "excerpt": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels."
   },
   {
-    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "Attackers exploited NemesIIS on one of Trend Micro\u2019s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-    "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-    "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-    "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "The cyberattacks across the country hit several states\u2019 unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek ."
-  },
-  {
-    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-    "source": "SecurityWeek",
-    "date": "2026-12-16",
-    "excerpt": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Scammers deploy new Android and iOS malware to target victims\u2019 crypto savings",
-    "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+    "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+    "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
     "source": "The Record",
     "date": "2026-12-17",
-    "excerpt": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx."
+    "excerpt": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance."
   },
   {
-    "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-    "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+    "title": "Canada\u2019s Alberta province says citizen data stolen during cyberattack",
+    "link": "https://therecord.media/canada-alberta-cyberattack-data",
     "source": "The Record",
     "date": "2026-12-17",
-    "excerpt": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents."
+    "excerpt": "More than five million residents of Canada\u2019s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information."
   },
   {
-    "title": "Warner plans AI focus as Senate Intel Committee chair",
-    "link": "https://therecord.media/warner-senate-intelligence-ai",
+    "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+    "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
     "source": "The Record",
-    "date": "2026-12-16",
-    "excerpt": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia."
-  },
-  {
-    "title": "CISA, cyber researchers warn of ransomware gangs using \u2018NemesIIS\u2019 bug",
-    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-    "source": "The Record",
-    "date": "2026-12-16",
-    "excerpt": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug."
-  },
-  {
-    "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-    "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-    "source": "The Record",
-    "date": "2026-12-16",
-    "excerpt": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said."
-  },
-  {
-    "title": "East Africa Is Getting A Shared Cybersecurity Plan - CIO Africa",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OT3M1YVp0dkZ4bEJoTndudGZ5NF9uMm5nM3hZbEI4dFdNNFIxZmlIQnM0ZWRhOGhURWVESi1Od3V1VEE1XzBqRjk2b1VkdTkzMG1PcjFMNGVwLWY5MERhSEloaDRuNWpTSkRpLW5lZEk5NjhXaTVGYnktbFE?oc=5",
-    "source": "Google News: Africa cybersecurity",
     "date": "2026-12-17",
-    "excerpt": "East Africa Is Getting A Shared Cybersecurity Plan CIO Africa"
+    "excerpt": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year."
   },
   {
-    "title": "EAC and Expertise France Partner to Strengthen Regional Cybersecurity in East Africa - TechAfrica News",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUNBNWlNVzdmanNMRHVVVVM4VUc1Q1F1STZ5cHRtOHlDbzR5TWp1T1pFSi1zaTAyTzRTQTZDQUlPeDRfNE1MYXRRWWt0NG5feFl6QTRJTkFrZEpiUGRYeTN2emdraV9Obmx1S3R1UlR6ck1qOWtfT1hPajVUYmJycVZrUnE0RlVMcDR2bW50Q0djVU1FQ3JQS1hR?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-16",
-    "excerpt": "EAC and Expertise France Partner to Strengthen Regional Cybersecurity in East Africa TechAfrica News"
+    "title": "Chinese money, Chinese buyer: Nigeria\u2019s first floating LNG plant nears decision",
+    "link": "https://www.theafricareport.com/440027/chinese-money-chinese-buyer-nigerias-first-floating-lng-plant-nears-decision/",
+    "source": "The Africa Report",
+    "date": "2026-12-18",
+    "excerpt": "A 15-year offtake deal and $500m from PetroChina brings UTM Offshore close to a final investment decision. But the plant has shrunk, its cost has risen to $3bn and its start date keeps slipping."
   },
   {
-    "title": "Can Kodak stock retain its recent cybersecurity gains? - Invezz",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWY2UVBQdzlFRWdwQXNaLUU2UG1VRlpyVG15U24zLUNpNmxXU0NDTko1NEtrNFR0a3BqZ2FvSzFCSW0xV0dGNHhQc1M3SHpURDFwUDBGMU1GaXg3aFdqMXJ4RUl1RGFub0hjYjdoVVk4eFV2OHB2RmJzM2FGbVZWX3VJbS1DeEVqb0w1Ylg3NU1tTm9IWUM0?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-15",
-    "excerpt": "Can Kodak stock retain its recent cybersecurity gains? Invezz"
+    "title": "Why is Ghana exporting nurses to the Caribbean when its hospitals desperately need them?",
+    "link": "https://www.theafricareport.com/440016/why-is-ghana-exporting-nurses-to-the-caribbean-when-its-hospitals-desperately-need-them/",
+    "source": "The Africa Report",
+    "date": "2026-12-18",
+    "excerpt": "Caribbean nations are clamouring for more Ghanaian nurses. In Ghana, some 110,000 trained health professionals remain unemployed while hospitals grapple with acute staff shortages."
   },
   {
-    "title": "Passport data breach: Nigeria turns to AI after immigration systems hack - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQ1FfemRTNWFQME9KTEwwVGh5ZkZSLXZ1R3VLSXFhSHBTb1FZcGhIUHdiMmxvUVBXb2w0LXBRTDN4ajJHQzZFdWNaZFdjQ19NQ1dvUHU5UDJmSDg?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-11",
-    "excerpt": "Passport data breach: Nigeria turns to AI after immigration systems hack BBC"
+    "title": "Nigeria\u2019s oilfield handover is creating a bigger prize",
+    "link": "https://www.theafricareport.com/439573/nigerias-oilfield-handover-is-creating-a-bigger-prize/",
+    "source": "The Africa Report",
+    "date": "2026-12-18",
+    "excerpt": "From tankers to engineering, Nigerian firms such as Caverton are reaching for work that grows around oil. Winning it will take expertise, capital and the ability to compete abroad."
   },
   {
-    "title": "East African Community and Expertise France join hands to Advance Cybersecurity in the region - The Tanzania Times",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1pWNGxaVzBudUMzUXJMTXNIWU13NlZwZThURUdIRVdOb253NXhYYW1ONktpeWotU0h2a0JpamZINWpvMDA5eWRkaWNTQjZXTkV0R2RhaVZBejlIMkhoTDcwazFrQVF5TDE5N3ZhOUthQldhVkZ2a0FmUDZ6ek5OemJmYnJrM3JMZ0FZRFRwLU5zUGNHNG9uSEE0cExCaklTaXM4eDVwZlF6blBwenVhazZFX3dLcFNmNXh4Mg?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-15",
-    "excerpt": "East African Community and Expertise France join hands to Advance Cybersecurity in the region The Tanzania Times"
+    "title": "10 things to know about Manuel Homem, Angola\u2019s likely next president",
+    "link": "https://www.theafricareport.com/439954/10-things-to-know-about-manuel-homem-angolas-likely-next-president/",
+    "source": "The Africa Report",
+    "date": "2026-12-17",
+    "excerpt": "A computer engineer born after independence, Manuel Homem is in line to lead Angola. Here\u2019s what to know about the man Jo\u00e3o Louren\u00e7o is backing."
   },
   {
-    "title": "Nigeria's immigration breach exposed Africa's cyber gap. Can homegrown security firms close it - Techpoint Africa",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdVBLRVY0SU5sUTM4U0JmWTctV0tKY1p6LXJvVW85SWU1X3JIZzk1MkFUS21lUm5QdXhHN0ptQjJWQVB2eXNTMXVUZTFST2wyamtzQzVORlFVczE5VHlPVVJ3blVidjdoVkVyZGswQlI?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-16",
-    "excerpt": "Nigeria's immigration breach exposed Africa's cyber gap. Can homegrown security firms close it Techpoint Africa"
+    "title": "MTN discloses Irancell procured US-controlled technology without authorisation",
+    "link": "https://www.theafricareport.com/439929/mtn-discloses-irancell-procured-us-controlled-technology-without-authorisation/",
+    "source": "The Africa Report",
+    "date": "2026-12-17",
+    "excerpt": "MTN Group has handed over documents to US prosecutors showing that its Iranian associate, Irancell, procured US-controlled technology without authorisation, with the South African telecoms giant\u2019s involvement."
+  },
+  {
+    "title": "Ukrainian operatives, Erik Prince and drones: The DRC\u2019s hidden battlefield",
+    "link": "https://www.theafricareport.com/439834/ukrainian-operatives-erik-prince-and-drones-the-drcs-hidden-battlefield/",
+    "source": "The Africa Report",
+    "date": "2026-12-17",
+    "excerpt": "As private military firms crowd into eastern Congo, amid escalating conflict between the Congolese army and FRN, evidence is mounting that Ukrainian fighters and equipment are part of the mix. Kyiv denies any role in the conflict."
   },
   {
     "title": "Bollor\u00e9 trial: How a French billionaire built and lost Africa\u2019s biggest port empire",
@@ -385,46 +385,53 @@
     "excerpt": "Who holds the region\u2019s biggest balance sheets? Here is our 2026 ranking of West Africa\u2019s 100 largest banks, part of our exclusive 300 Finance Champions ranking."
   },
   {
-    "title": "Rawbank, Afriland, AFG: Who dominates banking in Central Africa?",
-    "link": "https://www.theafricareport.com/439774/rawbank-afriland-afg-who-dominates-banking-in-central-africa/",
-    "source": "The Africa Report",
-    "date": "2026-12-16",
-    "excerpt": "Congolese institutions retain their lead, but their Cameroonian and Gabonese competitors are gaining ground in our exclusive ranking. The region is also seeing the arrival in force of AFG, an Ivorian player with big ambitions."
+    "title": "Employee Readiness for AI Cyber Threats Falls Short",
+    "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-18",
+    "excerpt": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks"
   },
   {
-    "title": "Kenya 2027: Why Gachagua is keeping Kalonzo waiting while courting Sifuna",
-    "link": "https://www.theafricareport.com/439762/kenya-2027-why-gachagua-is-keeping-kalonzo-waiting-while-courting-sifuna/",
-    "source": "The Africa Report",
-    "date": "2026-12-16",
-    "excerpt": "Once committed to backing Wiper Party leader Kalonzo Musyoka for the presidency, Kenya\u2019s de facto opposition leader is increasingly wooing Nairobi Senator Edwin Sifuna as he weighs who to support against William Ruto in next year\u2019s polls."
+    "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+    "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-17",
+    "excerpt": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language"
   },
   {
-    "title": "Kemi Seba aides arrested over alleged plot to bribe his way out of South African jail",
-    "link": "https://www.theafricareport.com/439721/kemi-seba-aides-arrested-over-alleged-plot-to-bribe-his-way-out-of-south-african-jail/",
-    "source": "The Africa Report",
-    "date": "2026-12-16",
-    "excerpt": "Two lawyers and a senior figure in the activist\u2019s NGO were caught in a police sting in Pretoria. Investigators say the plan initially involved killing the officials handling Seba\u2019s case."
+    "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+    "link": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-17",
+    "excerpt": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer"
   },
   {
-    "title": "Paul Kagame denounces \u2018contempt\u2019 for Rwanda, which the EU wants to \u2018punish\u2019",
-    "link": "https://www.theafricareport.com/439759/paul-kagame-denounces-contempt-for-rwanda-which-the-eu-wants-to-punish/",
-    "source": "The Africa Report",
-    "date": "2026-12-16",
-    "excerpt": "Accused by the EU of exploiting the DRC\u2019s resources, Alice Uwase is to head a new ministry in Rwanda. At her swearing-in, Paul Kagame hit back, denouncing European \u201ccontempt\u201d."
+    "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+    "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-17",
+    "excerpt": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups"
   },
   {
-    "title": "Zineb Bentahila: Morocco sends discreet Washington powerbroker to Israel",
-    "link": "https://www.theafricareport.com/439736/zineb-bentahila-morocco-sends-discreet-washington-powerbroker-to-israel/",
-    "source": "The Africa Report",
-    "date": "2026-12-16",
-    "excerpt": "Zineb Bentahila spent a decade building ties with Washington\u2019s Jewish groups, think tanks and lawmakers. Now Mohammed VI has given her the kingdom\u2019s most delicate posting."
+    "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
+    "link": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-17",
+    "excerpt": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX"
   },
   {
-    "title": "Chad claims victory as tribunal slashes Savannah Energy\u2019s $1bn ExxonMobil claim to $184m",
-    "link": "https://www.theafricareport.com/439709/chad-claims-victory-as-tribunal-slashes-savannah-energys-1bn-exxonmobil-claim-to-184m/",
-    "source": "The Africa Report",
-    "date": "2026-12-16",
-    "excerpt": "The ruling, nearly four years after the company was ousted, leaves N\u2019Djamena\u2019s nationalisation of the oil assets intact, and both sides are already spinning the verdict"
+    "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+    "link": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-17",
+    "excerpt": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems"
+  },
+  {
+    "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+    "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-17",
+    "excerpt": "NCC Group highlighted N0n\u2019s extensive investment in AI tooling to help it emerge as the most active ransomware group in November"
   },
   {
     "title": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
@@ -481,54 +488,5 @@
     "source": "Infosecurity Magazine",
     "date": "2026-12-15",
     "excerpt": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis"
-  },
-  {
-    "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
-    "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-15",
-    "excerpt": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute"
-  },
-  {
-    "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
-    "link": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-15",
-    "excerpt": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems"
-  },
-  {
-    "title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
-    "link": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-15",
-    "excerpt": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets"
-  },
-  {
-    "title": "G7 Issues New Advice to Boost SME Cybersecurity",
-    "link": "https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-15",
-    "excerpt": "G7 Cybersecurity Working Group calls for coordinated action to improve the cyber resilience of SMEs"
-  },
-  {
-    "title": "Top Cryptographers Call for Loosening of AI Research Restrictions",
-    "link": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-15",
-    "excerpt": "The world\u2019s top crypto experts want access to AI models to study encryption weaknesses"
-  },
-  {
-    "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
-    "link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-14",
-    "excerpt": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins"
-  },
-  {
-    "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
-    "link": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-14",
-    "excerpt": "The operation resulted in the seizure of over 300 servers used for hosting Akira\u2019s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group"
   }
 ]
