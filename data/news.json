@@ -1,5 +1,61 @@
 [
   {
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25",
+    "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA"
+  },
+  {
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25",
+    "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices"
+  },
+  {
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25",
+    "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the"
+  },
+  {
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25",
+    "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI"
+  },
+  {
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25",
+    "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job"
+  },
+  {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24",
+    "excerpt": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about"
+  },
+  {
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24",
+    "excerpt": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility"
+  },
+  {
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24",
+    "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the"
+  },
+  {
     "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
     "source": "The Hacker News",
@@ -49,60 +105,25 @@
     "excerpt": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is"
   },
   {
-    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on"
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24",
+    "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
   },
   {
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,"
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24",
+    "excerpt": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
   },
   {
-    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or"
-  },
-  {
-    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released"
-  },
-  {
-    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain"
-  },
-  {
-    "title": "Why Helpdesk Verification Has to Work Both Ways",
-    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful"
-  },
-  {
-    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,"
-  },
-  {
-    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-    "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-    "source": "The Hacker News",
-    "date": "2026-12-23",
-    "excerpt": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a"
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24",
+    "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
   },
   {
     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -189,25 +210,25 @@
     "excerpt": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
   },
   {
-    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "source": "BleepingComputer",
-    "date": "2026-12-22",
-    "excerpt": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24",
+    "excerpt": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek ."
   },
   {
-    "title": "German police investigate teen behind AI-built Prime Market drug platform",
-    "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "source": "BleepingComputer",
-    "date": "2026-12-22",
-    "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24",
+    "excerpt": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
   },
   {
-    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "source": "BleepingComputer",
-    "date": "2026-12-22",
-    "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24",
+    "excerpt": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek ."
   },
   {
     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
@@ -259,25 +280,11 @@
     "excerpt": "The cybersecurity firm has patched three HX appliance flaws, but it\u2019s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek ."
   },
   {
-    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-    "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-    "source": "SecurityWeek",
-    "date": "2026-12-22",
-    "excerpt": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek ."
-  },
-  {
-    "title": "Game Over: Continue?",
-    "link": "https://www.securityweek.com/game-over-continue/",
-    "source": "SecurityWeek",
-    "date": "2026-12-22",
-    "excerpt": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek ."
-  },
-  {
-    "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-    "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-    "source": "SecurityWeek",
-    "date": "2026-12-22",
-    "excerpt": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek ."
+    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+    "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "source": "The Record",
+    "date": "2026-12-24",
+    "excerpt": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
   },
   {
     "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
@@ -308,18 +315,18 @@
     "excerpt": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
   },
   {
-    "title": "Suspected scam compound boss extradited to US from Japan",
-    "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-    "source": "The Record",
-    "date": "2026-12-23",
-    "excerpt": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday \u2014 the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges."
+    "title": "Cybersecurity Awareness Month: Junior Achievement (JA) Africa Launches CyberSmart - Tech Build Africa",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tSGJsSTZ0eXR4RmN4eU9MTUZRSVI3VUtSZl9xNjdMeTVXNUZpQXFVLVVqWkxqV0RmYm5CcWpXb0p1dzE3dlN5S2szSFRwQm9NMVd5akNzUDU2RmlibE1PeUdyMlI1QURrbHdBUkJILTgyMFNKS3V4NWdMc2o4enc?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-24",
+    "excerpt": "Cybersecurity Awareness Month: Junior Achievement (JA) Africa Launches CyberSmart Tech Build Africa"
   },
   {
-    "title": "DataProtect acquisition: Maroc Telecom signs deal - DNE Africa",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZDRKNWxSOE40c0Y0ZnJZNUpzVm50eHoyMWlZZmRmY1BnMUhzZmhZVC1wSFBYcnJRdEFXYlRVajVsb3NMcEhSeWo4SFNlY2YyM2NTeHBQNEJrMG4yX2UxM0ZncnBvU2hoVVEwbw?oc=5",
+    "title": "Maroc Telecom to buy cybersecurity firm Dataprotect - Socialnetlink",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQnBveDRJck9YUWNOZmMzY19SRmNjZ0xTc0lKb0xEU2lwREpRN0I1RnVHMkswZlpFZlUwczMzaGhEaDByRUw3WkJveTJIR2pFZjJxdllrZVE0QzE0aWhfT1FRVmVZM2JabXBMajJTaHBUdHN6a28yci1pUHkxbWZaWkExaV9xOENjX3JpamJDZFMxMTJ5a1dWeGJpQ25pQQ?oc=5",
     "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-23",
-    "excerpt": "DataProtect acquisition: Maroc Telecom signs deal DNE Africa"
+    "date": "2026-12-25",
+    "excerpt": "Maroc Telecom to buy cybersecurity firm Dataprotect Socialnetlink"
   },
   {
     "title": "Maroc Telecom Acquires Moroccan Cybersecurity Firm Dataprotect - The North Africa Post",
@@ -329,18 +336,25 @@
     "excerpt": "Maroc Telecom Acquires Moroccan Cybersecurity Firm Dataprotect The North Africa Post"
   },
   {
-    "title": "South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports - IOL",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-24",
-    "excerpt": "South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports IOL"
-  },
-  {
     "title": "West Africa Needs a Cybersecurity Brigade as Urgently as a Counter-Terrorism Brigade - Modern Ghana",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM25sY3ZWYTZ3VUZYWlRZLVpaSThiaTJqTFdhejNlbTloanU3NUpEQU5QVjBoM0JVRXhPNjBYNnZtRURCanJrN2h2LUViMlUzU2R6dXJKbEl1V0cwZ19Id182dElhWWtVTzd6a0h6TWZBTUlXaERkeVh4bVhUa0dHTTFucExBMDZBb0ZySTNQM1poU2sxUjJjWi1PT3rSAZsBQVVfeXFMUElfWnA2dEEzT3RwcGZMY0NGRFFLZ0I4N2R2Qk0xRjV6U0JLTUdQM2M5SGN6ZDkxcDdDN1hObkRTd3JJeWJleTcwWW1KeXZkZmdVaFdWVVAzUzJWRmcxTG5LNkJZNnhKY0lxNklRdEh1aW1KOW1aWTNNbXdNNTRQX1BJRkhxVnl5cmFtaUVqUmI5TTJUSHR2Vmota00?oc=5",
     "source": "Google News: Africa cybersecurity",
     "date": "2026-12-20",
     "excerpt": "West Africa Needs a Cybersecurity Brigade as Urgently as a Counter-Terrorism Brigade Modern Ghana"
+  },
+  {
+    "title": "South Africa sounds the alarm over growing cybersecurity threats - MyBroadband",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2d6cm9tcF9aV1U1YTZKU0F3RDlUTzVTdmQzbmhCUXFxbHBMRkZ6N1JpSHZPTmFXQ3dyRUtSYlpDVTBfM0EzdnJYOV9TVnBXNFBXWDZIdk50dXVpTkpmaHJkVFIwcmF6WmNnX05yOElxU2p6U25YNWpyNXprZEtsRXR0MGpZVEF5UHNNeFZzUUVvZW5neHJBcDFvdDViVUhiTk1vWVlxMmdfWnlUVDI0NVRXd3BjeVU?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-24",
+    "excerpt": "South Africa sounds the alarm over growing cybersecurity threats MyBroadband"
+  },
+  {
+    "title": "DataProtect acquisition: Maroc Telecom signs deal - DNE Africa",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZDRKNWxSOE40c0Y0ZnJZNUpzVm50eHoyMWlZZmRmY1BnMUhzZmhZVC1wSFBYcnJRdEFXYlRVajVsb3NMcEhSeWo4SFNlY2YyM2NTeHBQNEJrMG4yX2UxM0ZncnBvU2hoVVEwbw?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-23",
+    "excerpt": "DataProtect acquisition: Maroc Telecom signs deal DNE Africa"
   },
   {
     "title": "Africa\u2019s cybersecurity challenge: Why governments must lead with strategic foresight and accountability - Business News Nigeria",
@@ -350,18 +364,25 @@
     "excerpt": "Africa\u2019s cybersecurity challenge: Why governments must lead with strategic foresight and accountability Business News Nigeria"
   },
   {
-    "title": "EAC and Expertise France sign cybersecurity deal - Africa Business Communities",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjF2N21fZ19GNEN5dUlfQ0JXdHI3aU5PSERPMW1tdkt2SlNVTFFvVHRFNHNJR3hWM09vVTZwNlhEbWxOVUdMZkVBeEo0OTdGSEhxR1F0RlJ6c09xaWlKeTdPckNSengyV0tEUGRHb1MtYjRCRjg2TndjTVVaRHVyVFNzUWJISjhEUjR1Nk1JQXVJTFAwdnpncFlVdw?oc=5",
+    "title": "South Africa steps up efforts to strengthen cybersecurity capabilities - www.nampa.org",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90c1pmZUtrNFFaMjMtSnh3VmdLNW1WYXYyNDlpYzVhWV9qbGwzcWJVRjk1Z2JweTJFMHVBVG84Tmt3VGRjajB0VmF1QQ?oc=5",
     "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-18",
-    "excerpt": "EAC and Expertise France sign cybersecurity deal Africa Business Communities"
+    "date": "2026-12-24",
+    "excerpt": "South Africa steps up efforts to strengthen cybersecurity capabilities www.nampa.org"
   },
   {
-    "title": "Mozambique\u2019s INTIC highlights progress in ICT regulation, cybersecurity and digital development - Tech Review Africa",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZXdzYnJieG13blM3dHFLSGFkOWxyZkprR1c4NktwLTY5WWpvaUs1Xy1oLVpLU0RIblN6S2dhd0JJNDZVX085d2dxSnZlOFRadmdQQ1JVVGkyaFgxSXJNeEg1dTk4ZjI5bFlqVnpKcVpuWS1OdmwwN2dXM3lsalZ6eElHbllJMHI1a0Nla2dKNDFMSGxmT3V3Ym9ieVMxb09EMnJuTmxtSXhtODlTSWNadDJXTDRsc2pSbEtNb3FuX214MDBOYVlXdkJDanU?oc=5",
+    "title": "South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5",
     "source": "Google News: Africa cybersecurity",
     "date": "2026-12-23",
-    "excerpt": "Mozambique\u2019s INTIC highlights progress in ICT regulation, cybersecurity and digital development Tech Review Africa"
+    "excerpt": "South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports IOL"
+  },
+  {
+    "title": "Nigeria 2027: Atiku survived last-minute disqualification 20 years ago, can he now?",
+    "link": "https://www.theafricareport.com/440704/nigeria-2027-atiku-survived-last-minute-disqualification-20-years-ago-can-he-now/",
+    "source": "The Africa Report",
+    "date": "2026-12-25",
+    "excerpt": "Less than a month before Nigeria\u2019s presidential election on 16 January, legal uncertainty clouds the candidacy of former vice president Atiku Abubakar, a frontline challenger to incumbent President Bola Tinubu."
   },
   {
     "title": "From boardroom power to diplomatic friction: Our top 10 South Africa stories in 2026",
@@ -427,11 +448,11 @@
     "excerpt": "From Nigeria to Sudan, the damage is straining national budgets, and Africa has only a fraction of the money it needs to adapt to climate change. Here is a breakdown of the cost of inaction, in infographics."
   },
   {
-    "title": "From Dangote\u2019s big bets to the AI rush: 10 stories that defined African business in 2026",
-    "link": "https://www.theafricareport.com/440049/from-dangotes-big-bets-to-the-ai-rush-the-10-stories-that-defined-african-business-in-2026/",
-    "source": "The Africa Report",
-    "date": "2026-12-23",
-    "excerpt": "From multi-billion-dollar energy projects and competing rail corridors to the AI data-centre rush and informal retail disruption, these are our 10 most-read business stories of the year."
+    "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
+    "link": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-12-24",
+    "excerpt": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com"
   },
   {
     "title": "HAECHI VII Operation Yields $142m in Seized Assets",
@@ -530,12 +551,5 @@
     "source": "Infosecurity Magazine",
     "date": "2026-12-21",
     "excerpt": "Konami says hackers stole millions of customer registration and shipping records"
-  },
-  {
-    "title": "ICO Warns of Record Year for Cyber-Related Data Breaches",
-    "link": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
-    "source": "Infosecurity Magazine",
-    "date": "2026-12-21",
-    "excerpt": "UK\u2019s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches"
   }
 ]
