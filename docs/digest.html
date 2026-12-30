@@ -39,10 +39,31 @@
 <body>
 <div class="wrap">
   <h1>🛰️ Africa/SADC Threat Intel Digest</h1>
-  <div class="sub">Weekly triage of cybersecurity news for IT/security staff at African organizations. Updated 2026-12-29 11:53 UTC &middot; 21 relevant of 69 triaged</div>
+  <div class="sub">Weekly triage of cybersecurity news for IT/security staff at African organizations. Updated 2026-12-30 11:29 UTC &middot; 16 relevant of 63 triaged</div>
 
   <h2>Relevant this week</h2>
   <div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html">Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</a><span class="badge breach">breach</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-30 &middot; relevance: Affects apache — widely deployed in under-resourced organizations — via credential, breach.</div>
+  <div>An intruder gained access to some of the Apache Software Foundation&#x27;s internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation&#x27;s own identity management software, and the intrusion was identified on December 8.</div>
+  <div class="why"><b>Why it matters here</b><br>If you run apache, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">apache</span> <span class="tag">credential</span> <span class="tag">breach</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html">New &quot;BunkerBuster&quot; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</a><span class="badge vulnerability">vulnerability</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: Affects linux — widely deployed in under-resourced organizations — via cve-, attackers.</div>
+  <div>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server&#x27;s own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month.</div>
+  <div class="why"><b>Why it matters here</b><br>If you run linux, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">linux</span> <span class="tag">cve-</span> <span class="tag">attackers</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html">Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</a><span class="badge vulnerability">vulnerability</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: Affects php — widely deployed in under-resourced organizations — via remote code, exploited.</div>
+  <div>Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.</div>
+  <div class="why"><b>Why it matters here</b><br>If you run php, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">php</span> <span class="tag">remote-code</span> <span class="tag">exploited</span></div>
+</div>
+<div class="card">
   <h3><a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html">Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</a><span class="badge vulnerability">vulnerability</span></h3>
   <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: Affects npm — widely deployed in under-resourced organizations — via active exploitation, exploitation.</div>
   <div>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.</div>
@@ -64,39 +85,11 @@
   <div><span class="tag">citrix</span> <span class="tag">credential</span> <span class="tag">breach</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html">What Happens When Security Teams Give AI a Goal Instead of a Task</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: Affects vpn — widely deployed in under-resourced organizations — via exposed.</div>
-  <div>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again.</div>
-  <div class="why"><b>Why it matters here</b><br>If you run vpn, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">vpn</span> <span class="tag">exposed</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html">⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</a><span class="badge breach">breach</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; relevance: Attack activity against bank-sector organizations, the same targets common across SADC.</div>
-  <div>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&#x27;s been digging through the board&#x27;s emails for bank details.</div>
-  <div class="why"><b>Why it matters here</b><br>If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">breach</span> <span class="tag">attackers</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</a><span class="badge policy_regulation">policy_regulation</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; ML &middot; relevance: Affects pypi, python — widely deployed in under-resourced organizations — via backdoor, credential.</div>
-  <div>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH</div>
-  <div class="why"><b>Why it matters here</b><br>If you run pypi, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">pypi</span> <span class="tag">backdoor</span> <span class="tag">credential</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#x27;s SVG Logo</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; relevance: Affects windows, npm — widely deployed in under-resourced organizations — via malware.</div>
-  <div>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack.</div>
-  <div class="why"><b>Why it matters here</b><br>If you run windows, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">windows</span> <span class="tag">malware</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; relevance: Affects nginx, php — widely deployed in under-resourced organizations — via attackers.</div>
-  <div>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.</div>
-  <div class="why"><b>Why it matters here</b><br>If you run nginx, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">nginx</span> <span class="tag">attackers</span></div>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/">New BunkerBuster Linux kernel flaw lets attackers bypass firewalls</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-30 &middot; relevance: Affects linux — widely deployed in under-resourced organizations — via attackers.</div>
+  <div>A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]</div>
+  <div class="why"><b>Why it matters here</b><br>If you run linux, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">linux</span> <span class="tag">attackers</span></div>
 </div>
 <div class="card">
   <h3><a href="https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/">Citrix discloses breach, urges customers to rotate credentials</a><span class="badge breach">breach</span></h3>
@@ -113,18 +106,11 @@
   <div><span class="tag">breach</span> <span class="tag">exposed</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">Vodafone data breach exposes banking details of some UK customers</a><span class="badge breach">breach</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-27 &middot; relevance: Attack activity against bank, payment-sector organizations, the same targets common across SADC.</div>
-  <div>Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]</div>
-  <div class="why"><b>Why it matters here</b><br>If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">data-breach</span> <span class="tag">breach</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/">Rogers warns of data breach impacting internet and TV customers</a><span class="badge breach">breach</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-27 &middot; relevance: Attack activity against telecom-sector organizations, the same targets common across SADC.</div>
-  <div>Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]</div>
-  <div class="why"><b>Why it matters here</b><br>If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">data-breach</span> <span class="tag">breach</span></div>
+  <h3><a href="https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/">Critical ByteDance AI Agent Vulnerability Exploited in Attacks</a><span class="badge vulnerability">vulnerability</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-30 &middot; relevance: Affects npm — widely deployed in under-resourced organizations — via exploited.</div>
+  <div>The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .</div>
+  <div class="why"><b>Why it matters here</b><br>If you run npm, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">npm</span> <span class="tag">exploited</span></div>
 </div>
 <div class="card">
   <h3><a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">Citrix Cloud Service Hacked via Known Apache Vulnerability</a><span class="badge vulnerability">vulnerability</span></h3>
@@ -134,18 +120,18 @@
   <div><span class="tag">citrix</span> <span class="tag">exploited</span> <span class="tag">hacked</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">Blackboard Breach Triggers Global Learning Platform Outage</a><span class="badge breach">breach</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-28 &middot; relevance: Security story involving africa, directly relevant to the region.</div>
-  <div>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .</div>
-  <div class="why"><b>Why it matters here</b><br>Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.</div>
-  <div><span class="tag">africa</span> <span class="tag">breach</span></div>
+  <h3><a href="https://therecord.media/starlink-hack-vienna-students">Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty</a><span class="badge breach">breach</span></h3>
+  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-29 &middot; relevance: Attack activity against university-sector organizations, the same targets common across SADC.</div>
+  <div>Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.</div>
+  <div class="why"><b>Why it matters here</b><br>If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">hacked</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a><span class="badge breach">breach</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-28 &middot; relevance: Attack activity against telecom-sector organizations, the same targets common across SADC.</div>
-  <div>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .</div>
-  <div class="why"><b>Why it matters here</b><br>If you run affected software, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">data-breach</span> <span class="tag">breach</span></div>
+  <h3><a href="https://therecord.media/citrix-cyberattack-breach-cloud">Citrix says breach exposed customers’ device management credentials</a><span class="badge breach">breach</span></h3>
+  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-29 &middot; relevance: Affects citrix — widely deployed in under-resourced organizations — via credential, breach.</div>
+  <div>Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.</div>
+  <div class="why"><b>Why it matters here</b><br>If you run citrix, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
+  <div><span class="tag">citrix</span> <span class="tag">credential</span> <span class="tag">breach</span></div>
 </div>
 <div class="card">
   <h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1FZdlBaZC1Jb2VFUHVnLVZ3a3ZMa2hZMmhlaWxoOXFpbUZuZElBdW9pNDdmVzNRYnVPWktaSTRqTzVFMmhxdlhuV1Q4UUluTVBoVmIwdngwcU9ETnNzaHpTamRnU3ViQUxHWG4wRlctOVktcDZoY3llb3BVYmpUUjh1YldBVUFEVllyZjgyRXJQTXZaNW85aU9aLUxEOUlvTzNRSVFqZGZBOWRMaFgzTnlzMA?oc=5">South Africa Strengthens Cybersecurity Measures Amid Rising Digital Threats - Medafrica Times</a><span class="badge other">other</span></h3>
@@ -162,36 +148,64 @@
   <div><span class="tag">africa</span> <span class="tag">nigeria</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFVXR0JrbEFvbGVnejlhSG56ckdHQXQxRXVnM3ZaMTBUNUtPWTlmY3YwaWk3S19fNzhOaFVTeWluY1EtNDB0NUFOOXZuUzJBRV82ZzlxWEJITjlMTmRmcUYzYXdpRFlDZGRtVkdJd0FRZDEwRDZGS1dFYmxJUU1ZYzd3blJ6U01heXc5NDNYeEdTZkptRk1YZUYwRHFOS0c5WGxxYQ?oc=5">Maroc Telecom Acquires Moroccan Cybersecurity Firm Dataprotect - The North Africa Post</a><span class="badge infrastructure">infrastructure</span></h3>
-  <div class="meta"><span class="src">Google News: Africa cybersecurity</span> &middot; 2026-12-23 &middot; MA &middot; relevance: Security story involving africa, directly relevant to the region.</div>
-  <div>Maroc Telecom Acquires Moroccan Cybersecurity Firm Dataprotect The North Africa Post</div>
+  <h3><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblhQbk9iWkFEaE5iVUlzUHpqMzlha3FMOW91WFZtaVFlc3VwLWlGdEpzcXBfVWNTci1kYWFKRzYtckJwSUFTbXpMUHNHT0p4WmtiZU5nUVhhU0h4OTU1MHU1Ynd6ZTBLSENkNlhtRVpHSzBwb1lYWmlGbUVDMk01bFNJVWdZUGlGR3hNOXhXamVCWXZRSlk0aWt0TEROei04Y0JHSktzZXR3c2czNUhIVTE3TTV2S2RaRXItNG9GMHJISEtscmZrU0lqb3FNSUNYUEE?oc=5">Former UK Security Minister visits AI-driven cybersecurity hub in Africa - GhanaWeb</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">Google News: Africa cybersecurity</span> &middot; 2026-12-28 &middot; GH &middot; relevance: Security story involving africa, ghana, directly relevant to the region.</div>
+  <div>Former UK Security Minister visits AI-driven cybersecurity hub in Africa GhanaWeb</div>
   <div class="why"><b>Why it matters here</b><br>Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.</div>
-  <div><span class="tag">africa</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2d6cm9tcF9aV1U1YTZKU0F3RDlUTzVTdmQzbmhCUXFxbHBMRkZ6N1JpSHZPTmFXQ3dyRUtSYlpDVTBfM0EzdnJYOV9TVnBXNFBXWDZIdk50dXVpTkpmaHJkVFIwcmF6WmNnX05yOElxU2p6U25YNWpyNXprZEtsRXR0MGpZVEF5UHNNeFZzUUVvZW5neHJBcDFvdDViVUhiTk1vWVlxMmdfWnlUVDI0NVRXd3BjeVU?oc=5">South Africa sounds the alarm over growing cybersecurity threats - MyBroadband</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">Google News: Africa cybersecurity</span> &middot; 2026-12-24 &middot; ZA &middot; relevance: Security story involving africa, south africa, directly relevant to the region.</div>
-  <div>South Africa sounds the alarm over growing cybersecurity threats MyBroadband</div>
-  <div class="why"><b>Why it matters here</b><br>Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.</div>
-  <div><span class="tag">africa</span> <span class="tag">south africa</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxObGJvMTUyOTZiVUNncTRmcnBJZjNFREN0bmttR015cjZFMVVVZkVhSTlHYTlzclJnenRId0tXeXdxWWFROVAxYWVWbGdSc0J0VE9EQzdTN0liMUZKMDNDRkJCMXRHRllIdXBXSVJTekZHVy1NcnJiOUJRbXlYYVdPU3RLaFdMeWNnRm5HNWZDS2JzY3FhOHkxdnRRalZkeHFqTzZqRWRnYjlGQ0FIcGc?oc=5">Cyberattacks put South Africa’s critical infrastructure on high alert - African Insider</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">Google News: Africa cybersecurity</span> &middot; 2026-12-26 &middot; ZA &middot; relevance: Security story involving africa, african, directly relevant to the region.</div>
-  <div>Cyberattacks put South Africa’s critical infrastructure on high alert African Insider</div>
-  <div class="why"><b>Why it matters here</b><br>Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.</div>
-  <div><span class="tag">africa</span> <span class="tag">african</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/">MOTT Botnet Targets Exposed Android Devices in 83 Countries</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">Infosecurity Magazine</span> &middot; 2026-12-23 &middot; relevance: Affects android — widely deployed in under-resourced organizations — via botnet, exposed.</div>
-  <div>An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed</div>
-  <div class="why"><b>Why it matters here</b><br>If you run android, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.</div>
-  <div><span class="tag">android</span> <span class="tag">botnet</span> <span class="tag">exposed</span></div>
+  <div><span class="tag">africa</span> <span class="tag">ghana</span></div>
 </div>
 
   <h2>Not relevant (filtered out)</h2>
   <div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-30 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,</div>
+  
+  <div><span class="tag">malware</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html">CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-30 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.</div>
+  
+  <div><span class="tag">actively-exploited</span> <span class="tag">active-exploitation</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.</div>
+  
+  <div><span class="tag">exploited</span> <span class="tag">credential</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html">Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Anthropic on Tuesday said it has removed an &quot;intrusive module&quot; that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a &quot;fraud prevention test&quot; that was run on less than 10% of Free, Pro, Max, and Ultra accounts.</div>
+  
+  <div><span class="tag">android</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html">QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&#x27;t Enough</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself.</div>
+  
+  <div><span class="tag">news</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html">A Defensive Framework to Mitigate Agentic Attacks</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools.</div>
+  
+  <div><span class="tag">attackers</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html">CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.</div>
+  
+  <div><span class="tag">active-exploitation</span> <span class="tag">exploited</span></div>
+</div>
+<div class="card">
   <h3><a href="https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html">Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</a><span class="badge other">other</span></h3>
   <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
   <div>Halo has disclosed that it&#x27;s seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. &quot;Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,&quot; the company said in an update.</div>
@@ -206,37 +220,51 @@
   <div><span class="tag">remote-code</span> <span class="tag">attackers</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy&#x27;s database for users&#x27; GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.</div>
-  
-  <div><span class="tag">credential</span> <span class="tag">breach</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html">mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.</div>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/">Coinbase says Christmas Day hack didn&#x27;t affect customer funds</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-30 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Coinbase, one of the world&#x27;s largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn&#x27;t steal any customer funds. [...]</div>
   
   <div><span class="tag">attackers</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes.</div>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/">PaperCut patches seven flaws exploited in zero-day attacks</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]</div>
   
-  <div><span class="tag">credential</span></div>
+  <div><span class="tag">zero-day</span> <span class="tag">exploited</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html">Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security</div>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">Hackers exploit critical RCE flaw in ByteDance AI agent</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance&#x27;s open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]</div>
+  
+  <div><span class="tag">rce</span> <span class="tag">exploited</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/">Wyoming declares state of emergency after flood of cyberattacks</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]</div>
   
   <div><span class="tag">news</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Intruder Breached Mistral AI&#x27;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Hacker News</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.</div>
+  <h3><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">Google confirms hackers stole Gemini 4 AI model code in breach</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]</div>
+  
+  <div><span class="tag">breach</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/">Hidden Claude Code data collector used on less than 10% of users</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]</div>
+  
+  <div><span class="tag">news</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/">Red Hat takes Ansible Galaxy offline following security breach</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]</div>
   
   <div><span class="tag">breach</span></div>
 </div>
@@ -276,46 +304,46 @@
   <div><span class="tag">credential</span> <span class="tag">breach</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">Anthropic removes Claude app system scanner after privacy backlash</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]</div>
+  <h3><a href="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">Oscar Health Data Breaches Impact 8.1 Million People</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-30 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .</div>
   
-  <div><span class="tag">windows</span></div>
+  <div><span class="tag">data-breach</span> <span class="tag">breach</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/">Microsoft to disable Exchange Online basic auth by default in January</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]</div>
+  <h3><a href="https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/">Wyoming Becomes Fourth State to Declare Cyber Emergency in December</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-30 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .</div>
+  
+  <div><span class="tag">bec</span> <span class="tag">exposed</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">ezTaxReturn Data Breach Impacts 2.6 Million People</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-30 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .</div>
+  
+  <div><span class="tag">data-breach</span> <span class="tag">breach</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/">Google Working to Identify Hacker Who Stole Gemini AI Code</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .</div>
   
   <div><span class="tag">news</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/">Microsoft Teams now lets admins block custom file extensions</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company&#x27;s security requirements. [...]</div>
+  <h3><a href="https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/">CISO Conversations: James Blake, CISO of CISOs</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .</div>
   
   <div><span class="tag">news</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">Academic publishing giant Springer Nature hit by cyberattack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]</div>
+  <h3><a href="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">Red Hat Investigating Ansible Galaxy Hack</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .</div>
   
-  <div><span class="tag">news</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-26 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Florida healthcare system Orlando Health has confirmed that it&#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]</div>
-  
-  <div><span class="tag">news</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/">Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">BleepingComputer</span> &middot; 2026-12-26 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]</div>
-  
-  <div><span class="tag">exploited</span> <span class="tag">threat-actors</span></div>
+  <div><span class="tag">zero-day</span> <span class="tag">credential</span></div>
 </div>
 <div class="card">
   <h3><a href="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/">HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</a><span class="badge other">other</span></h3>
@@ -332,74 +360,25 @@
   <div><span class="tag">remote-code</span> <span class="tag">zero-day</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">Industrial Automation Giant Phoenix Contact Hit by Cyberattack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .</div>
-  
-  <div><span class="tag">ransomware</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/">Mistral AI Discloses Security Breach Affecting Vibe Users</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .</div>
-  
-  <div><span class="tag">breach</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/">UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .</div>
+  <h3><a href="https://therecord.media/wyoming-state-government-cyberattacks">Wyoming latest state to declare state of emergency after series of cyber intrusions</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>The director of Wyoming&#x27;s Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”</div>
   
   <div><span class="tag">news</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/">Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .</div>
-  
-  <div><span class="tag">breach</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/">PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">SecurityWeek</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .</div>
-  
-  <div><span class="tag">zero-day</span> <span class="tag">exploited</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://therecord.media/arizona-cyberattack-university-ai">University of Arizona delays classes after cyberattack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.</div>
+  <h3><a href="https://therecord.media/playstation-privacy-policy-ai">Sony notifies players their data may be used for AI training, months after changing privacy policy</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.</div>
   
   <div><span class="tag">news</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://therecord.media/cyberattack-disrupts-access-to-science-journals">Cyberattack disrupts access to hundreds of scientific journals</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.</div>
+  <h3><a href="https://therecord.media/google-gemini-cyberattack-ai">Testing environment for two AI models penetrated by attacker, Google says</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-29 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.</div>
   
-  <div><span class="tag">breach</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://therecord.media/cyberattack-targets-hamburg-hacker-conference">Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-28 &middot; relevance: Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.</div>
-  <div>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.</div>
-  
-  <div><span class="tag">news</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://therecord.media/coinbase-crypto-theft-cyberattack">Coinbase confirms security incident after $84 million stolen on Christmas Day</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.</div>
-  
-  <div><span class="tag">news</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://therecord.media/france-cyberattack-ransomware-anubis">French law firm whose clients include Telegram’s Durov confirms cyberattack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Record</span> &middot; 2026-12-28 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.</div>
-  
-  <div><span class="tag">ransomware</span></div>
+  <div><span class="tag">credential</span></div>
 </div>
 <div class="card">
   <h3><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE8tSGJsSTZ0eXR4RmN4eU9MTUZRSVI3VUtSZl9xNjdMeTVXNUZpQXFVLVVqWkxqV0RmYm5CcWpXb0p1dzE3dlN5S2szSFRwQm9NMVd5akNzUDU2RmlibE1PeUdyMlI1QURrbHdBUkJILTgyMFNKS3V4NWdMc2o4enc?oc=5">Cybersecurity Awareness Month: Junior Achievement (JA) Africa Launches CyberSmart - Tech Build Africa</a><span class="badge other">other</span></h3>
@@ -414,6 +393,48 @@
   <div>Maroc Telecom to buy cybersecurity firm Dataprotect Socialnetlink</div>
   
   <div><span class="tag">news</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.theafricareport.com/440832/liberia-president-boakai-approves-5-7bn-infrastructure-deal/">Liberia President Boakai approves $5.7bn infrastructure deal</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-30 &middot; LR &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Liberia is betting billions on a gold miner to deliver the power plants and roads it needs. However, a deal promising industrial growth and jobs is already facing environmental opposition and US scrutiny.</div>
+  
+  <div><span class="tag">news</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.theafricareport.com/440829/who-are-the-mahamid-the-arabs-declared-persona-non-grata-by-niger-leader-tiani/">Who are the Mahamid, the Arabs declared persona non grata by Niger leader Tiani?</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-30 &middot; NE &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Accused by Niger’s military junta of colluding with armed groups, members of the Mahamid community, who have lived in Niger for several decades, have until 31 December to leave the country. Amid fear, bewilderment and anger, the community is struggling to understand the reasons behind this collective punishment.</div>
+  
+  <div><span class="tag">news</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio/">Ethiopia: Brook Taye, the dealmaker running the state’s 9trn birr portfolio</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-30 &middot; ET &middot; relevance: Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.</div>
+  <div>As head of Ethiopian Investment Holdings, Brook Taye controls more than 40 state companies, from Ethiopian Airlines to Ethio Telecom. The lawyer and economist who built Ethiopia’s capital market is now trying to turn the state into an investor that closes deals.</div>
+  
+  <div><span class="tag">ethiopia</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.theafricareport.com/440633/william-ruto-sudan-lamu-port-what-made-the-headlines-in-kenya-in-2026/">William Ruto, Sudan, Lamu port… What made the headlines in Kenya in 2026?</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-30 &middot; KE SD &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>In the lead-up to Kenya’s 2027 elections, all eyes were on President William Ruto this year, while others worried about the spillover of regional crises. The business sector also delivered positive news throughout 2026.</div>
+  
+  <div><span class="tag">kenya</span> <span class="tag">sudan</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan/">Calls grow for Abiy to stop Rapid Support Forces militia from attacking Sudan</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-29 &middot; ET SD &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Pressure is mounting on Prime Minister Abiy Ahmed to prevent the Rapid Support Forces (RSF) militia from using its bases in western Ethiopia to launch cross-border attacks into Sudan’s Gedaref province.</div>
+  
+  <div><span class="tag">ethiopia</span> <span class="tag">sudan</span></div>
+</div>
+<div class="card">
+  <h3><a href="https://www.theafricareport.com/440768/ebola-in-drc-how-kinshasa-is-striving-to-prevent-the-virus-from-spreading/">Ebola in DRC: How Kinshasa is striving to prevent the virus from spreading</a><span class="badge other">other</span></h3>
+  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-29 &middot; CD UG &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
+  <div>Seven months after the outbreak was declared in Ituri, on the DRC border with Uganda, Ebola is threatening to spread to Kinshasa, a sprawling megacity of 17 million people, where surveillance measures have been stepped up. Our report from a capital city on high alert.</div>
+  
+  <div><span class="tag">uganda</span></div>
 </div>
 <div class="card">
   <h3><a href="https://www.theafricareport.com/440745/kenya-rutos-uphill-battle-for-reelection-in-2027/">Kenya: Ruto’s uphill battle for reelection in 2027</a><span class="badge other">other</span></h3>
@@ -444,48 +465,6 @@
   <div><span class="tag">africa</span> <span class="tag">african</span></div>
 </div>
 <div class="card">
-  <h3><a href="https://www.theafricareport.com/440213/ibrahim-mahama-women-who-lead-cocaine-what-made-the-headlines-in-ghana-in-2026/">Ibrahim Mahama, women who lead, cocoa… What made the headlines in Ghana in 2026?</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-28 &middot; GH &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Ghana’s year in The Africa Report was a story about who really holds power.</div>
-  
-  <div><span class="tag">africa</span> <span class="tag">ghana</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.theafricareport.com/440144/nigeria-2027-5-reasons-tinubu-may-struggle-to-avoid-a-runoff/">Nigeria 2027: 5 reasons Tinubu may struggle to avoid a runoff</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-28 &middot; NE NG &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>The incumbent could top the poll on 16 January and still be forced into a second round, where a split opposition would finally have one candidate to rally behind.</div>
-  
-  <div><span class="tag">nigeria</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.theafricareport.com/440712/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/">Sudan declares Ethiopia ‘aggressor state’ as thousands flee border fighting</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-28 &middot; ET SD &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Sudan declared neighbouring Ethiopia an “aggressor state” on Sunday, accusing it of allowing cross-border attacks as thousands flee fighting that has raised fears of a new front in the country’s nearly four-year war.</div>
-  
-  <div><span class="tag">ethiopia</span> <span class="tag">sudan</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.theafricareport.com/440219/dangote-indimi-elumelu-the-top-10-stories-on-nigeria-in-2026/">Dangote, Indimi, Elumelu… The top 10 stories on Nigeria in 2026</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-28 &middot; NE NG &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Nigeria’s year in The Africa Report was dominated by big capital and the people who control it.</div>
-  
-  <div><span class="tag">africa</span> <span class="tag">nigeria</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.theafricareport.com/438100/ethiopia-has-had-a-hard-year-10-stories-to-remember-2026/">Ethiopia has had a hard year: 10 stories to remember 2026</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-27 &middot; ER ET &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>The Africa Report’s top Ethiopian stories of the year ranged from the Tigray crisis and the looming Ethiopia-Eritrea war to regional issues, including trade, business, and GERD.</div>
-  
-  <div><span class="tag">africa</span> <span class="tag">ethiopia</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.theafricareport.com/440473/cheating-husbands-a-mother-who-sued-her-country-and-mandelas-ugly-shoes-2026s-best-of-coffee-with/">Cheating husbands, a mother who sued her country and Mandela’s ugly shoes: 2026’s Best of Coffee With</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">The Africa Report</span> &middot; 2026-12-26 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>From the secrets behind a global Netflix sensation to a woman who defied Washington and a minister who got the job with just 20 minutes’ notice, we revisit some of our most memorable Coffee With conversations of 2026.</div>
-  
-  <div><span class="tag">news</span></div>
-</div>
-<div class="card">
   <h3><a href="https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/">Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns</a><span class="badge other">other</span></h3>
   <div class="meta"><span class="src">Infosecurity Magazine</span> &middot; 2026-12-24 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
   <div>Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com</div>
@@ -505,27 +484,6 @@
   <div>A fake Adobe page checked its own code before sending people to a bogus Microsoft login</div>
   
   <div><span class="tag">microsoft 365</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/">CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">Infosecurity Magazine</span> &middot; 2026-12-23 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Agencies must fix the critical flaw by December 25 and check whether attackers got in first</div>
-  
-  <div><span class="tag">zero-day</span> <span class="tag">attackers</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/">Ivanti Takes ITSM Service Offline After ARTEX Attack</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">Infosecurity Magazine</span> &middot; 2026-12-23 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack</div>
-  
-  <div><span class="tag">ivanti</span></div>
-</div>
-<div class="card">
-  <h3><a href="https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/">Duke University and CMU Restrict Online Access After AI Attacks</a><span class="badge other">other</span></h3>
-  <div class="meta"><span class="src">Infosecurity Magazine</span> &middot; 2026-12-23 &middot; relevance: No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.</div>
-  <div>Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks</div>
-  
-  <div><span class="tag">news</span></div>
 </div>
 
   <footer>
