@@ -1,5 +1,26 @@
 [
   {
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "source": "The Hacker News",
+    "date": "2027-01-02",
+    "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Affects ios, safari \u2014 widely deployed in under-resourced organizations \u2014 via cve-, hacked.",
+      "category": "vulnerability",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.",
+      "why_it_matters_africa": "If you run ios, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
+      "countries": [],
+      "suggested_tags": [
+        "ios",
+        "cve-",
+        "hacked"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
     "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
     "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
     "source": "The Hacker News",
@@ -279,20 +300,22 @@
     "backend": "heuristic"
   },
   {
-    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-    "source": "The Hacker News",
-    "date": "2026-12-31",
-    "excerpt": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "source": "BleepingComputer",
+    "date": "2027-01-01",
+    "excerpt": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
     "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites.",
-      "why_it_matters_africa": "",
+      "relevant": true,
+      "relevance_reason": "Affects ios \u2014 widely deployed in under-resourced organizations \u2014 via hacked, attackers.",
+      "category": "breach",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "why_it_matters_africa": "If you run ios, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
       "countries": [],
       "suggested_tags": [
-        "bec"
+        "ios",
+        "hacked",
+        "attackers"
       ]
     },
     "backend": "heuristic"
@@ -457,12 +480,12 @@
     "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
     "source": "BleepingComputer",
     "date": "2026-12-30",
-    "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
     "triage": {
       "relevant": true,
       "relevance_reason": "Affects apache \u2014 widely deployed in under-resourced organizations \u2014 via credential, breach.",
       "category": "breach",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "why_it_matters_africa": "If you run apache, verify you are on a patched version; unpatched instances are the most common entry point for small teams without dedicated security staff.",
       "countries": [],
       "suggested_tags": [
@@ -566,26 +589,6 @@
       "countries": [],
       "suggested_tags": [
         "zero-day",
-        "exploited"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-    "source": "BleepingComputer",
-    "date": "2026-12-29",
-    "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "rce",
         "exploited"
       ]
     },
@@ -886,20 +889,58 @@
     "backend": "heuristic"
   },
   {
-    "title": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclN3MVh4OXRHcUtPX2Y1YW9SdWFuZW93dlVldkF5UFBZeTlKWmotb3JjTk9kMW1jMnpIMm42aHFaUFl5NjFVWDVqclZEN0tmcTgzVWlwZ0Y4NTJ5Y3ZDZGF5Y0xuR2FhX251cFpPVUNIcmc3Z1lCQXB2SUxMQ0tUT1JQSHRySk05T3BpU1VQVjZrc013MUR1UGdkMXJtck1nUUNRTjhSaHBoeUk?oc=5",
+    "title": "AFRACA Cybersecurity Internship 2027: Remote Opportunities for Recent Graduates Across Africa - Global South Opportunities",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rNUlFYzBQSjhTNjQ1cUp2TUY1QkVYaFRUckxOLVVFSVdBRk5FaHlqR2R4OW82TU1zRzgyVTRKUy00YVZyLXZ1SDNWMjRjVmtuVUJ0M3JEQncycm9TTk9yT1pGRWFPcFhmRDBJ?oc=5",
     "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-31",
-    "excerpt": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk Bloomberg.com",
+    "date": "2027-01-02",
+    "excerpt": "AFRACA Cybersecurity Internship 2027: Remote Opportunities for Recent Graduates Across Africa Global South Opportunities",
     "triage": {
       "relevant": true,
       "relevance_reason": "Security story involving africa, directly relevant to the region.",
       "category": "other",
-      "summary": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk Bloomberg.com",
+      "summary": "AFRACA Cybersecurity Internship 2027: Remote Opportunities for Recent Graduates Across Africa Global South Opportunities",
       "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
       "countries": [],
       "suggested_tags": [
         "africa"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclN3MVh4OXRHcUtPX2Y1YW9SdWFuZW93dlVldkF5UFBZeTlKWmotb3JjTk9kMW1jMnpIMm42aHFaUFl5NjFVWDVqclZEN0tmcTgzVWlwZ0Y4NTJ5Y3ZDZGF5Y0xuR2FhX251cFpPVUNIcmc3Z1lCQXB2SUxMQ0tUT1JQSHRySk05T3BpU1VQVjZrc013MUR1UGdkMXJtck1nUUNRTjhSaHBoeUk?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2026-12-31",
+    "excerpt": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk Bloomberg",
+    "triage": {
+      "relevant": true,
+      "relevance_reason": "Security story involving africa, directly relevant to the region.",
+      "category": "other",
+      "summary": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk Bloomberg",
+      "why_it_matters_africa": "Regional story: organizations in the region should check whether the described exposure or technique applies to their own systems.",
+      "countries": [],
+      "suggested_tags": [
+        "africa"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "R292.8 billion state-owned agency with just two cybersecurity employees ordered to destroy 7 million personal records - Daily Investor",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMjFndFJwSENjUlpHQjY3TGNtXzBiWWE2eC1XRUtpMmJBSTVrYWFnVHlUd2ppckdQa1p6NVZtMGRmZ2IwXzNGX09Qb0dMdnREdFFSLTNYS3RWTWljWWlFSEZ2dTNva1kxYUpJUWR3a0Nmem9MejFyLTA3U01LLTJVY0YtTklpZGV3c3E0dk1GYmVWWmNYazhVd0hYMkJKNzBEejJzY0pCTW81eEtXcUtOX09na2xTUUFWaWJhQ0ppSVhpeGI4NHhQNGxyLXFUWmNGTWU5dVpnWjd1UVZrRGhpdi1pUXVJWEgzaGJIX05FRjNWMlVfVnpZ?oc=5",
+    "source": "Google News: Africa cybersecurity",
+    "date": "2027-01-02",
+    "excerpt": "R292.8 billion state-owned agency with just two cybersecurity employees ordered to destroy 7 million personal records Daily Investor",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "R292.8 billion state-owned agency with just two cybersecurity employees ordered to destroy 7 million personal records Daily Investor",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
       ]
     },
     "backend": "heuristic"
@@ -970,25 +1011,6 @@
     "backend": "heuristic"
   },
   {
-    "title": "Why cybersecurity stocks are rallying again on Thursday? - Invezz",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEFMdHlLZlN3aVIzODc3S1dJUE83b0NSd01qVDYtcFpMbkdDNnJ1NW9qdjZvcGRsNjJUYk1BMlBxTkFCVWlHdXNnY3dtWTVHN0xDN3k5Mno4STgwNlJLRGFYVHBiaS12TFEtS2lxMWktQ2M1bWtRcGRyWmRDdUVabWNEamlfd1BzS2xreS13ZjNjeGI2b0pVcmJ3?oc=5",
-    "source": "Google News: Africa cybersecurity",
-    "date": "2026-12-31",
-    "excerpt": "Why cybersecurity stocks are rallying again on Thursday? Invezz",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "Industry, business, or political news with no vulnerability, incident, or technique defenders can act on.",
-      "category": "other",
-      "summary": "Why cybersecurity stocks are rallying again on Thursday? Invezz",
-      "why_it_matters_africa": "",
-      "countries": [],
-      "suggested_tags": [
-        "news"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
     "title": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa - LEADERSHIP Newspapers",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2RxN3RfZXVoZHlOZmNvZFNUNFJYVW9HM3ZpUm1MZ05jS0NoWWU4elhPRUF4QzRsOHphZEEzdjRCSmRiMUt2QWU0Rk93VTVPRWoxVHd4NmNZMHRUZTNKWklOTEMtRUswVXdfeHkydGlHUXQyVndmSDNiUnJ2YTB2a0lBckxJWmNEUGdhbjJqWkJvR2ZWTV9yQ1VUSFhoUQ?oc=5",
     "source": "Google News: Africa cybersecurity",
@@ -1007,6 +1029,25 @@
       "suggested_tags": [
         "africa",
         "nigeria"
+      ]
+    },
+    "backend": "heuristic"
+  },
+  {
+    "title": "Olivier Bancoult: Mourning a paradise lost in the Chagos Archipelago",
+    "link": "https://www.theafricareport.com/440839/olivier-bancoult-mourning-a-paradise-lost-in-the-chagos-archipelago/",
+    "source": "The Africa Report",
+    "date": "2027-01-02",
+    "excerpt": "Chagossian community leader Olivier Bancoult rues the day the Indian Ocean residents were forcibly removed to make way for a US military base, as the islanders\u2019 fight for justice continues.",
+    "triage": {
+      "relevant": false,
+      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
+      "category": "other",
+      "summary": "Chagossian community leader Olivier Bancoult rues the day the Indian Ocean residents were forcibly removed to make way for a US military base, as the islanders\u2019 fight for justice continues.",
+      "why_it_matters_africa": "",
+      "countries": [],
+      "suggested_tags": [
+        "news"
       ]
     },
     "backend": "heuristic"
@@ -1202,29 +1243,6 @@
       ],
       "suggested_tags": [
         "ethiopia"
-      ]
-    },
-    "backend": "heuristic"
-  },
-  {
-    "title": "William Ruto, Sudan, Lamu port\u2026 What made the headlines in Kenya in 2026?",
-    "link": "https://www.theafricareport.com/440633/william-ruto-sudan-lamu-port-what-made-the-headlines-in-kenya-in-2026/",
-    "source": "The Africa Report",
-    "date": "2026-12-30",
-    "excerpt": "In the lead-up to Kenya\u2019s 2027 elections, all eyes were on President William Ruto this year, while others worried about the spillover of regional crises. The business sector also delivered positive news throughout 2026.",
-    "triage": {
-      "relevant": false,
-      "relevance_reason": "No African angle, and no widely-deployed-platform issue with a transferable lesson for low-resource defenders.",
-      "category": "other",
-      "summary": "In the lead-up to Kenya\u2019s 2027 elections, all eyes were on President William Ruto this year, while others worried about the spillover of regional crises. The business sector also delivered positive news throughout 2026.",
-      "why_it_matters_africa": "",
-      "countries": [
-        "KE",
-        "SD"
-      ],
-      "suggested_tags": [
-        "kenya",
-        "sudan"
       ]
     },
     "backend": "heuristic"
